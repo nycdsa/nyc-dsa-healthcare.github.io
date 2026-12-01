@@ -29,6 +29,20 @@
       "borough": "New York"
     },
     {
+      "id": "action_network:8070e9e1-6e49-44f5-9797-cbfc888247d9",
+      "name": "Healthcare Working Group Winter Social",
+      "date": "2026-12-13T14:00:00Z",
+      "date_formatted": "2:00 PM, Sunday December 13, 2026",
+      "month_year": "2026-12",
+      "month_label": "December 2026",
+      "status": "confirmed",
+      "description": "<p>Join us for a Winter social!</p>",
+      "browser_url": "https://actionnetwork.org/events/healthcare-working-group-winter-social",
+      "signup_url": "https://actionnetwork.org/events/healthcare-working-group-winter-social",
+      "location": "113 N 3rd St",
+      "borough": "Brooklyn"
+    },
+    {
       "id": "action_network:c3a7d954-9d22-46df-9326-fb68e89cdc7b",
       "name": "Healthcare Working Group General Meeting ",
       "date": "2026-12-17T18:30:00Z",
@@ -59,232 +73,6 @@
   ],
   "calendar": [
     {
-      "month_label": "November 2026",
-      "month_year": "2026-11",
-      "weeks": [
-        [
-          {
-            "day": 1,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 2,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 3,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 4,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 5,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 6,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 7,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          }
-        ],
-        [
-          {
-            "day": 8,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 9,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 10,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 11,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 12,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 13,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 14,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          }
-        ],
-        [
-          {
-            "day": 15,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 16,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 17,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 18,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 19,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 20,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 21,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          }
-        ],
-        [
-          {
-            "day": 22,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 23,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 24,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 25,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 26,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 27,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 28,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          }
-        ],
-        [
-          {
-            "day": 29,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 30,
-            "in_month": true,
-            "events": [],
-            "is_today": true
-          },
-          {
-            "day": 0,
-            "in_month": false,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 0,
-            "in_month": false,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 0,
-            "in_month": false,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 0,
-            "in_month": false,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 0,
-            "in_month": false,
-            "events": [],
-            "is_today": false
-          }
-        ]
-      ]
-    },
-    {
       "month_label": "December 2026",
       "month_year": "2026-12",
       "weeks": [
@@ -305,7 +93,7 @@
             "day": 1,
             "in_month": true,
             "events": [],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 2,
@@ -410,7 +198,22 @@
           {
             "day": 13,
             "in_month": true,
-            "events": [],
+            "events": [
+              {
+                "id": "action_network:8070e9e1-6e49-44f5-9797-cbfc888247d9",
+                "name": "Healthcare Working Group Winter Social",
+                "date": "2026-12-13T14:00:00Z",
+                "date_formatted": "2:00 PM, Sunday December 13, 2026",
+                "month_year": "2026-12",
+                "month_label": "December 2026",
+                "status": "confirmed",
+                "description": "<p>Join us for a Winter social!</p>",
+                "browser_url": "https://actionnetwork.org/events/healthcare-working-group-winter-social",
+                "signup_url": "https://actionnetwork.org/events/healthcare-working-group-winter-social",
+                "location": "113 N 3rd St",
+                "borough": "Brooklyn"
+              }
+            ],
             "is_today": false
           },
           {
@@ -1280,6 +1083,232 @@
           {
             "day": 0,
             "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          }
+        ]
+      ]
+    },
+    {
+      "month_label": "April 2027",
+      "month_year": "2027-04",
+      "weeks": [
+        [
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 1,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 2,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 3,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          }
+        ],
+        [
+          {
+            "day": 4,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 5,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 6,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 7,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 8,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 9,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 10,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          }
+        ],
+        [
+          {
+            "day": 11,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 12,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 13,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 14,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 15,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 16,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 17,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          }
+        ],
+        [
+          {
+            "day": 18,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 19,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 20,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 21,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 22,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 23,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 24,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          }
+        ],
+        [
+          {
+            "day": 25,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 26,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 27,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 28,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 29,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 30,
+            "in_month": true,
             "events": [],
             "is_today": false
           },
