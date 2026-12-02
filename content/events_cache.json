@@ -43,6 +43,20 @@
       "borough": "Brooklyn"
     },
     {
+      "id": "action_network:77307f2b-a1e7-46bd-8c9c-b063ec8e784a",
+      "name": "Comms Committee: NYHA 101 Video Working Session",
+      "date": "2026-12-16T18:00:00Z",
+      "date_formatted": "6:00 PM, Wednesday December 16, 2026",
+      "month_year": "2026-12",
+      "month_label": "December 2026",
+      "status": "confirmed",
+      "description": "<p>Join the communications committee to ideate, script, and develop a pre-production plan for an elevated \"NYHA 101\" explainer video featuring Healthcare Working Group members. All backgrounds welcome. Will be hybrid with 2-hour time anticipated, but we can work longer should folks be motivated to do so! </p>",
+      "browser_url": "https://actionnetwork.org/events/comms-committee-nyha-101-video-working-session",
+      "signup_url": "https://actionnetwork.org/events/comms-committee-nyha-101-video-working-session",
+      "location": "315 West 35th Street",
+      "borough": "New York"
+    },
+    {
       "id": "action_network:c3a7d954-9d22-46df-9326-fb68e89cdc7b",
       "name": "Healthcare Working Group General Meeting ",
       "date": "2026-12-17T18:30:00Z",
@@ -93,13 +107,13 @@
             "day": 1,
             "in_month": true,
             "events": [],
-            "is_today": true
+            "is_today": false
           },
           {
             "day": 2,
             "in_month": true,
             "events": [],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 3,
@@ -231,7 +245,22 @@
           {
             "day": 16,
             "in_month": true,
-            "events": [],
+            "events": [
+              {
+                "id": "action_network:77307f2b-a1e7-46bd-8c9c-b063ec8e784a",
+                "name": "Comms Committee: NYHA 101 Video Working Session",
+                "date": "2026-12-16T18:00:00Z",
+                "date_formatted": "6:00 PM, Wednesday December 16, 2026",
+                "month_year": "2026-12",
+                "month_label": "December 2026",
+                "status": "confirmed",
+                "description": "<p>Join the communications committee to ideate, script, and develop a pre-production plan for an elevated \"NYHA 101\" explainer video featuring Healthcare Working Group members. All backgrounds welcome. Will be hybrid with 2-hour time anticipated, but we can work longer should folks be motivated to do so! </p>",
+                "browser_url": "https://actionnetwork.org/events/comms-committee-nyha-101-video-working-session",
+                "signup_url": "https://actionnetwork.org/events/comms-committee-nyha-101-video-working-session",
+                "location": "315 West 35th Street",
+                "borough": "New York"
+              }
+            ],
             "is_today": false
           },
           {
