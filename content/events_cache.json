@@ -29,20 +29,6 @@
       "borough": "New York"
     },
     {
-      "id": "action_network:fd231b29-f946-41ec-b362-17f6b682f7ee",
-      "name": "Healthcare in FY27 Budget",
-      "date": "2026-12-12T14:00:00Z",
-      "date_formatted": "2:00 PM, Saturday December 12, 2026",
-      "month_year": "2026-12",
-      "month_label": "December 2026",
-      "status": "confirmed",
-      "description": "<p>Join us for a political education event focused on Healthcare in the 2027 New York State budget! We'll discuss the Trump cuts in the Big Beautiful Bill and how we can expect the state to respond.</p>",
-      "browser_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
-      "signup_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
-      "location": "315 West 35th Street",
-      "borough": "Manhattan"
-    },
-    {
       "id": "action_network:8070e9e1-6e49-44f5-9797-cbfc888247d9",
       "name": "Healthcare Working Group Winter Social",
       "date": "2026-12-13T14:00:00Z",
@@ -81,6 +67,20 @@
       "description": "<p>This will be virtual more info coming soon</p>",
       "browser_url": "https://actionnetwork.org/events/healthcare-working-group-general-meeting-11",
       "signup_url": "https://actionnetwork.org/events/healthcare-working-group-general-meeting-11",
+      "location": "1191 Bedford Ave",
+      "borough": "Brooklyn"
+    },
+    {
+      "id": "action_network:fd231b29-f946-41ec-b362-17f6b682f7ee",
+      "name": "Healthcare in FY27 Budget",
+      "date": "2026-12-19T14:00:00Z",
+      "date_formatted": "2:00 PM, Saturday December 19, 2026",
+      "month_year": "2026-12",
+      "month_label": "December 2026",
+      "status": "confirmed",
+      "description": "<p>Join us for a political education event focused on Healthcare in the 2027 New York State budget! We'll discuss the Trump cuts in the Big Beautiful Bill and how we can expect the state to respond.</p>",
+      "browser_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
+      "signup_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
       "location": "1191 Bedford Ave",
       "borough": "Brooklyn"
     },
@@ -139,7 +139,7 @@
             "day": 4,
             "in_month": true,
             "events": [],
-            "is_today": true
+            "is_today": false
           },
           {
             "day": 5,
@@ -160,7 +160,7 @@
                 "borough": "Saratoga Springs"
               }
             ],
-            "is_today": false
+            "is_today": true
           }
         ],
         [
@@ -218,22 +218,7 @@
           {
             "day": 12,
             "in_month": true,
-            "events": [
-              {
-                "id": "action_network:fd231b29-f946-41ec-b362-17f6b682f7ee",
-                "name": "Healthcare in FY27 Budget",
-                "date": "2026-12-12T14:00:00Z",
-                "date_formatted": "2:00 PM, Saturday December 12, 2026",
-                "month_year": "2026-12",
-                "month_label": "December 2026",
-                "status": "confirmed",
-                "description": "<p>Join us for a political education event focused on Healthcare in the 2027 New York State budget! We'll discuss the Trump cuts in the Big Beautiful Bill and how we can expect the state to respond.</p>",
-                "browser_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
-                "signup_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
-                "location": "315 West 35th Street",
-                "borough": "Manhattan"
-              }
-            ],
+            "events": [],
             "is_today": false
           }
         ],
@@ -322,7 +307,22 @@
           {
             "day": 19,
             "in_month": true,
-            "events": [],
+            "events": [
+              {
+                "id": "action_network:fd231b29-f946-41ec-b362-17f6b682f7ee",
+                "name": "Healthcare in FY27 Budget",
+                "date": "2026-12-19T14:00:00Z",
+                "date_formatted": "2:00 PM, Saturday December 19, 2026",
+                "month_year": "2026-12",
+                "month_label": "December 2026",
+                "status": "confirmed",
+                "description": "<p>Join us for a political education event focused on Healthcare in the 2027 New York State budget! We'll discuss the Trump cuts in the Big Beautiful Bill and how we can expect the state to respond.</p>",
+                "browser_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
+                "signup_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
+                "location": "1191 Bedford Ave",
+                "borough": "Brooklyn"
+              }
+            ],
             "is_today": false
           }
         ],
