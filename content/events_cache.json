@@ -3,8 +3,8 @@
     {
       "id": "action_network:eaf9f363-7cd5-449a-a26b-bf754eba2ae7",
       "name": "You Decide What Works: Slides selection for NYHA 101s party",
-      "date": "2026-12-10T18:30:00Z",
-      "date_formatted": "6:30 PM, Thursday December 10, 2026",
+      "date": "2026-12-10T18:00:00Z",
+      "date_formatted": "6:00 PM, Thursday December 10, 2026",
       "month_year": "2026-12",
       "month_label": "December 2026",
       "status": "confirmed",
@@ -166,8 +166,8 @@
               {
                 "id": "action_network:eaf9f363-7cd5-449a-a26b-bf754eba2ae7",
                 "name": "You Decide What Works: Slides selection for NYHA 101s party",
-                "date": "2026-12-10T18:30:00Z",
-                "date_formatted": "6:30 PM, Thursday December 10, 2026",
+                "date": "2026-12-10T18:00:00Z",
+                "date_formatted": "6:00 PM, Thursday December 10, 2026",
                 "month_year": "2026-12",
                 "month_label": "December 2026",
                 "status": "confirmed",
