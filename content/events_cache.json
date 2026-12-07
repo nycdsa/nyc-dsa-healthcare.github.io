@@ -83,6 +83,20 @@
       "signup_url": "https://actionnetwork.org/events/nyha-labor-power-mapping-with-senator-gustavo-rivera",
       "location": "315 W 35th St",
       "borough": "New York "
+    },
+    {
+      "id": "action_network:665b026d-2490-452c-9742-b47215e09046",
+      "name": "HCWG / TRBA New Year's Eve Social",
+      "date": "2026-12-31T20:00:00Z",
+      "date_formatted": "8:00 PM, Thursday December 31, 2026",
+      "month_year": "2026-12",
+      "month_label": "December 2026",
+      "status": "confirmed",
+      "description": "<p>Join the Healthcare Working Group and Trans Rights & Bodily Autonomy Working Group for a New Year's Eve social!</p>",
+      "browser_url": "https://actionnetwork.org/events/hcwg-trba-new-years-eve-social",
+      "signup_url": "https://actionnetwork.org/events/hcwg-trba-new-years-eve-social",
+      "location": "66 Rivington St",
+      "borough": "New York"
     }
   ],
   "calendar": [
@@ -139,13 +153,13 @@
             "day": 6,
             "in_month": true,
             "events": [],
-            "is_today": true
+            "is_today": false
           },
           {
             "day": 7,
             "in_month": true,
             "events": [],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 8,
@@ -384,7 +398,22 @@
           {
             "day": 31,
             "in_month": true,
-            "events": [],
+            "events": [
+              {
+                "id": "action_network:665b026d-2490-452c-9742-b47215e09046",
+                "name": "HCWG / TRBA New Year's Eve Social",
+                "date": "2026-12-31T20:00:00Z",
+                "date_formatted": "8:00 PM, Thursday December 31, 2026",
+                "month_year": "2026-12",
+                "month_label": "December 2026",
+                "status": "confirmed",
+                "description": "<p>Join the Healthcare Working Group and Trans Rights & Bodily Autonomy Working Group for a New Year's Eve social!</p>",
+                "browser_url": "https://actionnetwork.org/events/hcwg-trba-new-years-eve-social",
+                "signup_url": "https://actionnetwork.org/events/hcwg-trba-new-years-eve-social",
+                "location": "66 Rivington St",
+                "borough": "New York"
+              }
+            ],
             "is_today": false
           },
           {
