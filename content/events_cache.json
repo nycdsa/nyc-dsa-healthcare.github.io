@@ -57,6 +57,20 @@
       "borough": "Brooklyn"
     },
     {
+      "id": "action_network:40e85ce9-a5d1-43ce-92d7-c118d264ed47",
+      "name": "New York Health Act Field Power Mapping Session ",
+      "date": "2026-12-18T18:00:00Z",
+      "date_formatted": "6:00 PM, Friday December 18, 2026",
+      "month_year": "2026-12",
+      "month_label": "December 2026",
+      "status": "confirmed",
+      "description": "<p>Help plan the field plan for the upcoming year for the New York Health Act! Let's look at who's who in Albany and City Council and plan how to move them. We want to make a tentative tabling, canvassing and community events plan for the next year after the changes to government leadership.</p>",
+      "browser_url": "https://actionnetwork.org/events/new-york-health-act-field-power-mapping-session",
+      "signup_url": "https://actionnetwork.org/events/new-york-health-act-field-power-mapping-session",
+      "location": "315 W 35th St",
+      "borough": "New York"
+    },
+    {
       "id": "action_network:fd231b29-f946-41ec-b362-17f6b682f7ee",
       "name": "Healthcare in FY27 Budget",
       "date": "2026-12-19T14:00:00Z",
@@ -171,7 +185,7 @@
             "day": 9,
             "in_month": true,
             "events": [],
-            "is_today": true
+            "is_today": false
           },
           {
             "day": 10,
@@ -192,7 +206,7 @@
                 "borough": "New York"
               }
             ],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 11,
@@ -286,7 +300,22 @@
           {
             "day": 18,
             "in_month": true,
-            "events": [],
+            "events": [
+              {
+                "id": "action_network:40e85ce9-a5d1-43ce-92d7-c118d264ed47",
+                "name": "New York Health Act Field Power Mapping Session ",
+                "date": "2026-12-18T18:00:00Z",
+                "date_formatted": "6:00 PM, Friday December 18, 2026",
+                "month_year": "2026-12",
+                "month_label": "December 2026",
+                "status": "confirmed",
+                "description": "<p>Help plan the field plan for the upcoming year for the New York Health Act! Let's look at who's who in Albany and City Council and plan how to move them. We want to make a tentative tabling, canvassing and community events plan for the next year after the changes to government leadership.</p>",
+                "browser_url": "https://actionnetwork.org/events/new-york-health-act-field-power-mapping-session",
+                "signup_url": "https://actionnetwork.org/events/new-york-health-act-field-power-mapping-session",
+                "location": "315 W 35th St",
+                "borough": "New York"
+              }
+            ],
             "is_today": false
           },
           {
