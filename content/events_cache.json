@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "action_network:eaf9f363-7cd5-449a-a26b-bf754eba2ae7",
-      "name": "You Decide What Works: Slides selection for NYHA 101s party",
-      "date": "2026-12-10T18:00:00Z",
-      "date_formatted": "6:00 PM, Thursday December 10, 2026",
-      "month_year": "2026-12",
-      "month_label": "December 2026",
-      "status": "confirmed",
-      "description": "<p>We need to explain the New York Health Act (statewide Medicare for All) to thousands more people. We use PowerPoint slides for these educational events. But which ones? We have seen and used dozens of different ones. Which are best? What information is &nbsp;presented most simply and compellingly? You can tell us. Come help choose.<br>We will ask participants to rate slides one by one for content, didactic effectiveness, clarity, and cleverness. Your opinion counts whether you know a lot or a little (or nada). We want to know which materials you think are best for different audiences.</p>",
-      "browser_url": "https://actionnetwork.org/events/you-decide-what-works-slides-selection-for-nyha-101s-party",
-      "signup_url": "https://actionnetwork.org/events/you-decide-what-works-slides-selection-for-nyha-101s-party",
-      "location": "711 W.168th St.",
-      "borough": "New York"
-    },
-    {
       "id": "action_network:8070e9e1-6e49-44f5-9797-cbfc888247d9",
       "name": "Healthcare Working Group Winter Social",
       "date": "2026-12-13T14:00:00Z",
@@ -190,29 +176,14 @@
           {
             "day": 10,
             "in_month": true,
-            "events": [
-              {
-                "id": "action_network:eaf9f363-7cd5-449a-a26b-bf754eba2ae7",
-                "name": "You Decide What Works: Slides selection for NYHA 101s party",
-                "date": "2026-12-10T18:00:00Z",
-                "date_formatted": "6:00 PM, Thursday December 10, 2026",
-                "month_year": "2026-12",
-                "month_label": "December 2026",
-                "status": "confirmed",
-                "description": "<p>We need to explain the New York Health Act (statewide Medicare for All) to thousands more people. We use PowerPoint slides for these educational events. But which ones? We have seen and used dozens of different ones. Which are best? What information is &nbsp;presented most simply and compellingly? You can tell us. Come help choose.<br>We will ask participants to rate slides one by one for content, didactic effectiveness, clarity, and cleverness. Your opinion counts whether you know a lot or a little (or nada). We want to know which materials you think are best for different audiences.</p>",
-                "browser_url": "https://actionnetwork.org/events/you-decide-what-works-slides-selection-for-nyha-101s-party",
-                "signup_url": "https://actionnetwork.org/events/you-decide-what-works-slides-selection-for-nyha-101s-party",
-                "location": "711 W.168th St.",
-                "borough": "New York"
-              }
-            ],
-            "is_today": true
+            "events": [],
+            "is_today": false
           },
           {
             "day": 11,
             "in_month": true,
             "events": [],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 12,
