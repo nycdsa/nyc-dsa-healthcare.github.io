@@ -8,8 +8,8 @@
 <div class="hdt-stripe">
   <div class="hdt-hero2">
     <div>
-      <h1 class="hdt-head">NY lawmakers and party committees have taken <span class="num" id="hero-num">—</span> from <span id="hero-phrase">the healthcare industry</span></h1>
-      <p class="hdt-lede">New York's lawmakers accept millions from the very corporations, professional associations, and special interest groups that are actively blocking the passing of single payer bills like the <a class="hdt-lede-link" href="{{ SITEURL }}/pages/ny-health-act.html">New York Health Act</a> and Medicare for All. Use this tool to track the healthcare industry and hold our elected officials accountable.</p>
+      <h1 class="hdt-head" id="hdt-head">NY lawmakers and party committees have taken <span class="num" id="hero-num">—</span> from <span id="hero-phrase">the healthcare industry</span></h1>
+      <p class="hdt-lede" id="hdt-lede">New York's lawmakers accept millions from the very corporations, professional associations, and special interest groups that are actively blocking the passing of single payer bills like the <a class="hdt-lede-link" href="{{ SITEURL }}/pages/ny-health-act.html">New York Health Act</a> and Medicare for All. Use this tool to track the healthcare industry and hold our elected officials accountable.</p>
     </div>
     <div class="hdt-donorbox" id="hero-box"></div>
   </div>
@@ -60,19 +60,19 @@
   <div class="hdt-inner">
     <div class="hdt-update">
       <details class="hdt-update-details">
-        <summary><span class="hdt-update-tag">New</span> Sunday, September 27, 2026 tool updates</summary>
+        <summary><span class="hdt-update-tag">New</span> Saturday, December 12, 2026 tool updates</summary>
         <ul class="hdt-update-list">
-          <li><strong>Party committees added (major change).</strong> We now track healthcare-industry money to the Democratic and Republican <strong>state, county, Senate, and Assembly campaign committees</strong>. Because state law lets these committees accept nearly unlimited contributions, corporations and industry PACs funnel most of their political money through them rather than giving to individual candidates, who face strict limits. Capturing that flow makes the overall total jump sharply (~$9 million to ~$31 million).</li>
-          <li><strong>Unions are now separate.</strong> Union donations are shown as their own set of contributors with their own total, and are not counted in the healthcare-industry figure. The unions we track: SEIU, CWA, NYSNA, DC37, UFT, and Doctors Council.</li>
-          <li><strong>Healthcare share added.</strong> Each recipient now shows what percentage of all the money they raised comes from the healthcare industry.</li>
+          <li><strong>Lobbying data added (major change).</strong> We now track how much healthcare organizations spend lobbying New York State government, drawn from the semi-annual reports filed with the NYS Commission on Ethics and Lobbying in Government. These filings don't show exactly who was lobbied, but they reveal the sheer amount of capital healthcare organizations pour into Albany to get policy decisions made in their favor.</li>
+          <li><strong>Data refreshed through December 2026.</strong> Donation figures are now current as of early December 2026. November looks lighter than other months because of a reporting lag combined with the drop in spending that typically follows an election.</li>
+          <li><strong>Lobbying reporting lag.</strong> July–December 2026 lobbying activity is not reported until mid-January 2027, so it is not yet reflected here.</li>
         </ul>
       </details>
     </div>
     <details class="hdt-explainer">
       <summary>About this Tool</summary>
       <div class="hdt-explainer-body">
-        <p>This tool shows which healthcare industry actors fund New York's legislators and party committees. Large corporations and special interests give through many channels at once, so we group subsidiaries, executives, and PACs under their parent companies to reveal the full reach of a single entity's giving. Centene, for example, routes the bulk of its donations through its health plans, spread across 40+ different entities.</p>
-        <p>It also tracks money given to the Republican and Democratic county, state, Senate, and Assembly committees. Much of the healthcare industry's money flows here because contributions to these committees are nearly unlimited, which makes them an attractive channel for corporations and industry PACs.</p>
+        <p>This tool shows how much money the healthcare industry funnels into New York State politics. This includes showing how much all of the organizations fund New York's legislators and party committees, as well as how much is spent on lobbying. Large corporations and special interests give to legislators and committees through many channels at once, so we group subsidiaries, executives, and PACs under their parent companies to reveal the full reach of a single entity's giving. Centene, for example, routes the bulk of its donations through its health plans, spread across 40+ different entities.</p>
+        <p>Much of the healthcare industry's money for campaigns and elections flows through party committees. There are fewer regulations for giving to committees versus individual campaigns, resulting in committee giving being nearly unlimited. This is what makes them an attractive channel for corporations and industry PACs.</p>
         <p>Union donations are shown as a separate total that does <em>not</em> count toward the overall healthcare industry figure (click "Unions" in the sector dropdown to see it). Rather than report on all union giving, of which there is far more not shown, we include only unions connected to healthcare through the workers they represent. Union giving is harder to read than direct contributions from healthcare corporations and industry groups, because unions give to legislators for many reasons, whereas a corporation's or PAC's donation is a more direct expression of its specific healthcare interests. For that reason, we keep these union contributions in their own toggle and total.</p>
         <p>Among the non-union contributors, we deliberately exclude some healthcare-related groups that openly support single payer. Everyone shown is neutral, of unknown position, or explicitly opposed to single payer. Not every donation here is bad, but the public deserves the full picture of how much the industry pours into our politics.</p>
         <p>This tool is new and probably has some small mistakes. If you spot something verifiably wrong, email us at <a href="mailto:healthcare.nyc.dsa@gmail.com">healthcare.nyc.dsa@gmail.com</a> and we'll fix it quickly. We welcome feedback and ideas to make it better, and we plan to update it monthly to keep the data current.</p>
@@ -85,6 +85,7 @@
         <button id="tg-rec" class="on" data-mode="recipients">Recipients</button>
         <button id="tg-con" data-mode="contributors">Contributors</button>
         <button id="tg-uni" data-mode="unions">Union contributions</button>
+        <button id="tg-lob" data-mode="lobbying">Lobbying</button>
       </div>
       <div class="hdt-tools">
         <span class="hdt-count" id="hdt-count"></span>
@@ -132,7 +133,7 @@
   const OFFICEL={governor:'Governor',state_senate:'State Senate',assembly:'Assembly',party_committee:'Party committee'};
   // Statewide committees: the leader who controls the committee (shown on the card).
   const CONTROLLERS={
-    "Democratic Senate Campaign Committee (DSCC)":"Andrea Stewart-Cousins",
+    "Democratic Senate Campaign Committee (DSCC)":"Shelley Mayer",
     "Democratic Assembly Campaign Committee (DACC)":"Carl Heastie",
     "New York State Democratic Committee":"Kathy Hochul",
     "Republican Senate Campaign Committee (RSCC)":"Rob Ortt",
@@ -216,7 +217,7 @@
     post_acute_long_term_care:'post-acute and long-term care providers',
     adult_day_care:'adult day care operators',
     renal_dialysis:'renal care and dialysis centers',
-    pharma:'pharmaceutical companies',
+    pharma:'pharmaceutical companies and drug distributors',
     medical_device:'medical device companies',
     industry_association:'healthcare industry and provider associations',
     healthcare_executive:'healthcare executives',
@@ -281,7 +282,7 @@
     // Sector + Legislative Branch dropdowns are identical on both toggles.
     const s=$('fb-sector');
     s.innerHTML=['<option value="">All sectors</option>'].concat(
-      Object.keys(D.summary.by_sector||{}).map(k=>`<option value="${k}">${LAB[k]||k}</option>`),
+      Object.keys(D.summary.by_sector||{}).filter(k=>k!=='healthcare_executive').sort((a,b)=>(LAB[a]||a).localeCompare(LAB[b]||b)).map(k=>`<option value="${k}">${LAB[k]||k}</option>`),
       ['<option value="union">Unions (shown separately)</option>']).join('');
     s.value=FILT.sector;
     const b=$('fb-branch');
@@ -289,8 +290,9 @@
       BRANCHES.map(x=>`<option value="${x.v}">${x.l}</option>`)).join('');
     b.value=FILT.branch;
     const st=$('fb-status');
+    const presentStatus=new Set((D.candidates||[]).map(c=>c.status));
     st.innerHTML=['<option value="">All statuses</option>'].concat(
-      STATUSES.map(x=>`<option value="${x.v}">${x.l}</option>`)).join('');
+      STATUSES.filter(x=>presentStatus.has(x.v)).map(x=>`<option value="${x.v}">${x.l}</option>`)).join('');
     st.value=FILT.status;
     const p=$('fb-party');
     p.innerHTML=['<option value="">All parties</option>'].concat(
@@ -389,12 +391,12 @@
     const mStart=m=>m+'-01';
     const mEnd=m=>{ const y=+m.slice(0,4), mo=+m.slice(5,7); return `${m}-${String(new Date(y,mo,0).getDate()).padStart(2,'0')}`; };
     let dragging=false, startI=null;
-    svg.addEventListener('mousedown',e=>{ const r=e.target.closest&&e.target.closest('rect.bar'); if(!r) return;
+    svg.addEventListener('mousedown',e=>{ if(MODE==='lobbying')return; const r=e.target.closest&&e.target.closest('rect.bar'); if(!r) return;
       dragging=true; startI=+r.dataset.i; tip.classList.remove('on'); e.preventDefault(); });
     svg.addEventListener('mousemove',e=>{ if(!dragging) return; const r=e.target.closest&&e.target.closest('rect.bar'); if(!r) return;
       const cur=+r.dataset.i, lo=Math.min(startI,cur), hi=Math.max(startI,cur);
       rects.forEach(b=>{ const bi=+b.dataset.i; b.classList.toggle('dim', bi<lo||bi>hi); }); });
-    window.addEventListener('mouseup',e=>{ if(!dragging) return; dragging=false;
+    window.addEventListener('mouseup',e=>{ if(MODE==='lobbying'){ dragging=false; return; } if(!dragging) return; dragging=false;
       const r=(e.target&&e.target.closest)?e.target.closest('rect.bar'):null;
       const endI=r?+r.dataset.i:startI, lo=Math.min(startI,endI), hi=Math.max(startI,endI);
       const from=mStart(data[lo].month), to=mEnd(data[hi].month);
@@ -566,7 +568,7 @@
     const dw=D.meta.date_window||{};
     const opts = MODAL.mode!=='recipients'
       ? ['<option value="">All branches</option>'].concat(BRANCHES.map(b=>`<option value="${b.v}"${MFILT.branch===b.v?' selected':''}>${b.l}</option>`)).join('')
-      : ['<option value="">All sectors</option>'].concat(Object.keys(D.summary.by_sector||{}).map(k=>`<option value="${k}"${MFILT.sector===k?' selected':''}>${LAB[k]||k}</option>`)).join('');
+      : ['<option value="">All sectors</option>'].concat(Object.keys(D.summary.by_sector||{}).filter(k=>k!=='healthcare_executive').sort((a,b)=>(LAB[a]||a).localeCompare(LAB[b]||b)).map(k=>`<option value="${k}"${MFILT.sector===k?' selected':''}>${LAB[k]||k}</option>`)).join('');
     // Both card types now use click-to-filter on their lists, so the entity
     // (recipient / donor) dropdown is removed from the modal filter bar entirely.
     const entHTML = '';
@@ -765,15 +767,21 @@
 
   function setMode(m){ MODE=m;
     $('tg-rec').classList.toggle('on',m==='recipients'); $('tg-con').classList.toggle('on',m==='contributors');
-    $('tg-uni').classList.toggle('on',m==='unions');
-    $('hdt-search').placeholder=m==='recipients'?'Search a legislator…':m==='unions'?'Search a union…':'Search a donor…';
+    $('tg-uni').classList.toggle('on',m==='unions'); $('tg-lob').classList.toggle('on',m==='lobbying');
+    const lob=(m==='lobbying');
+    setLobChrome(lob);
+    $('hdt-search').value='';
+    $('hdt-search').placeholder=lob?'Search an entity…':m==='recipients'?'Search a legislator…':m==='unions'?'Search a union…':'Search a donor…';
+    // Lobbying is a self-contained view over its own dataset.
+    if(lob){ ensureLobbying(lobApply); return; }
     FILT.donor=''; FILT.lawmaker='';
     // Union mode is its own dataset; clear any sector filter (n/a) on entry/exit.
     if(m==='unions') FILT.sector=''; else if(FILT.sector==='union') FILT.sector='';
     fillFilters(); applyFilter(); }
   $('tg-rec').onclick=()=>setMode('recipients'); $('tg-con').onclick=()=>setMode('contributors');
-  $('tg-uni').onclick=()=>setMode('unions');
-  $('hdt-search').addEventListener('input',grid); $('hdt-sort').addEventListener('change',grid);
+  $('tg-uni').onclick=()=>setMode('unions'); $('tg-lob').onclick=()=>setMode('lobbying');
+  function regrid(){ if(MODE==='lobbying') lobGrid(); else grid(); }
+  $('hdt-search').addEventListener('input',regrid); $('hdt-sort').addEventListener('change',regrid);
 
   function method(){ const m=D.meta,dw=m.date_window?`${m.date_window.start} to ${m.date_window.end}`:'';
     $('hdt-method').innerHTML=[`<strong>Source:</strong> ${m.source||'NYS Board of Elections'} — itemized contributions, ${dw}.`,
@@ -783,9 +791,175 @@
       `<strong>Classifications:</strong> the largest donors are hand-reviewed from public sources; some smaller donors are auto-matched to curated healthcare and union reference lists. We welcome corrections.`
     ].filter(Boolean).map(li=>`<li>${li}</li>`).join(''); }
 
+  // ---------- LOBBYING (separate dataset: NY State lobbying spend) ----------
+  // Lobbying is money the healthcare industry spends to lobby Albany — NOT money
+  // given to lawmakers. It lives in its own JSON and its own self-contained view,
+  // so it never touches the donation aggregation machinery above.
+  let L=null, lobLoaded=false;
+  const HEAD0=$('hdt-head').innerHTML, LEDE0=$('hdt-lede').innerHTML;
+  const tlHintEl=document.querySelector('.hdt-tl-hint');
+  const HINT0=tlHintEl?tlHintEl.innerHTML:'';
+  const CSV0={href:$('hdt-csv').getAttribute('href'), text:$('hdt-csv').textContent};
+  const lobFilter={sector:'',year:''};
+  const LOBSEC={ industry_association:'Trade / industry assoc.',
+    large_hospital_health_system:'Hospitals & health systems',
+    hospital_health_system_provider:'Hospitals & providers', health_insurer:'Insurers / health plans',
+    pharma:'Pharma', provider_group:'Provider groups',
+    nursing_home_rehab:'Nursing homes & assisted living', home_care:'Home care',
+    renal_dialysis:'Dialysis', medical_device:'Medical devices',
+    imaging_diagnostics:'Imaging & diagnostics', adult_day_care:'Adult day care',
+    cannabis:'Cannabis (medical)', other_healthcare_related:'Other healthcare' };
+  function lobYears(){ return (L&&L.meta&&L.meta.years)||[]; }
+  function lobAmt(e){ if(lobFilter.year){ const y=e.by_year[lobFilter.year]; return y?y.total:0; } return e.total; }
+  function lobItems(){
+    let items=(L.entities||[]).slice();
+    if(lobFilter.sector) items=items.filter(e=>e.sector===lobFilter.sector);
+    return items.map(e=>({e,amt:lobAmt(e)})).filter(x=>x.amt>0);
+  }
+  function lobSectors(){ const s={}; (L.entities||[]).forEach(e=>{ const a=lobAmt(e); if(a>0) s[e.sector]=(s[e.sector]||0)+a; });
+    return Object.entries(s).sort((a,b)=>b[1]-a[1]); }
+  function lobTotalShown(){ return lobItems().reduce((a,x)=>a+x.amt,0); }
+  function lobCard(e,amt,mx){
+    const tag=(LOBSEC[e.sector]||e.sector||'').toUpperCase();
+    const nn=(e.client_names||[]).length;
+    return `<div class="hdt-card" data-lobkey="${encodeURIComponent(e.entity)}">
+      <div class="hdt-card-top"><div>
+        <div class="hdt-tags"><span class="hdt-tag chamber lob">${tag}</span>${e.matched?'':'<span class="hdt-tag status fcand" title="Folded in from filings; sector guessed, not hand-verified">unverified</span>'}</div>
+        <div class="hdt-card-name">${escH(e.entity)}</div>
+        <div class="hdt-card-place"><span>${nn} filing name${nn===1?'':'s'}</span></div></div></div>
+      <div class="hdt-card-bot"><div class="hdt-card-amt">${money(amt)}</div>
+        <div class="hdt-card-cap">spent lobbying Albany${lobFilter.year?(' · '+lobFilter.year):''}</div>
+        <div class="hdt-card-track"><div class="hdt-card-fill lob" style="width:${(amt/mx*100).toFixed(0)}%"></div></div></div></div>`;
+  }
+  function lobGrid(){
+    const q=($('hdt-search').value||'').toLowerCase().trim();
+    const sort=$('hdt-sort').value;
+    let items=lobItems();
+    if(q) items=items.filter(x=>x.e.entity.toLowerCase().includes(q));
+    if(sort==='az') items.sort((a,b)=>a.e.entity.localeCompare(b.e.entity));
+    else if(sort==='amtasc') items.sort((a,b)=>a.amt-b.amt);
+    else items.sort((a,b)=>b.amt-a.amt);
+    $('hdt-count').textContent=items.length+' entit'+(items.length===1?'y':'ies');
+    $('hdt-grid').classList.remove('union');
+    $('hdt-empty').style.display=items.length?'none':'block';
+    const mx=Math.max(1,...items.map(x=>x.amt));
+    $('hdt-grid').innerHTML=items.slice(0,400).map(x=>lobCard(x.e,x.amt,mx)).join('');
+    $('hdt-grid').querySelectorAll('.hdt-card').forEach(el=>el.addEventListener('click',()=>openLobModal(decodeURIComponent(el.dataset.lobkey))));
+  }
+  // Biggest spenders box in the hero (reuses the donation donor-box slots, teal).
+  function lobDonorBox(){
+    const items=lobItems().slice().sort((a,b)=>b.amt-a.amt);
+    const top=items.slice(0,6); const mx=Math.max(1,...top.map(x=>x.amt));
+    const secLbl=lobFilter.sector?escH(LOBSEC[lobFilter.sector]||lobFilter.sector)+' ':'healthcare-industry ';
+    $('db-top').classList.add('lob');
+    $('db-top').innerHTML=`<div class="lbl">Total ${secLbl}lobbying spend${lobFilter.year?(' · '+lobFilter.year):''}</div>
+      <div class="big">${full(lobTotalShown())}</div>
+      <div class="cap">${items.length} entities · ${lobFilter.year||'2019–present'}</div>`;
+    $('db-hd').textContent='Biggest Spenders';
+    $('db-list').innerHTML=top.map((x,i)=>`<div class="hdt-dl-row" data-lobjump="${escA(x.e.entity)}" style="cursor:pointer">
+      <div class="hdt-dl-rank">${i+1}</div>
+      <div><div class="hdt-dl-name">${escH(x.e.entity)}</div><div class="hdt-dl-bar lob" style="width:${(x.amt/mx*100).toFixed(0)}%"></div></div>
+      <div class="hdt-dl-amt lob">${money(x.amt)}</div></div>`).join('');
+    $('db-list').querySelectorAll('[data-lobjump]').forEach(el=>el.onclick=()=>openLobModal(el.dataset.lobjump));
+  }
+  // Over-time view: total lobbying by year, rendered into the hero timeline SVG.
+  // Click a year bar to filter (toggles the Year control).
+  function lobTimeline(){
+    const svg=$('hdt-tl'), tip=$('hdt-tip'); const years=lobYears();
+    // NY lobbying is reported twice a year (Jan–June, July–Dec) — half-year bars are
+    // the finest granularity the filings allow.
+    const periods=[]; years.forEach(y=>{ periods.push(y+'-H1'); periods.push(y+'-H2'); });
+    const tot={}; periods.forEach(p=>tot[p]=0);
+    (L.entities||[]).forEach(e=>{ if(lobFilter.sector&&e.sector!==lobFilter.sector) return;
+      const bp=e.by_period||{}; periods.forEach(p=>{ if(bp[p]) tot[p]+=bp[p].total; }); });
+    let data=periods.map(p=>({key:p,year:p.slice(0,4),half:p.slice(5),amount:tot[p]}));
+    while(data.length && data[data.length-1].amount===0) data.pop();  // drop unfiled trailing half
+    if(!data.length){ svg.innerHTML=''; return; }
+    const W=1180,H=260,pad={t:14,r:8,b:30,l:58};
+    svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+    const mx=Math.max(1,...data.map(d=>d.amount)); const bw=(W-pad.l-pad.r)/data.length;
+    let h='';
+    [0,0.5,1].forEach(f=>{ const y=H-pad.b-(f*(H-pad.t-pad.b));
+      h+=`<line class="ygrid" x1="${pad.l}" y1="${y}" x2="${W-pad.r}" y2="${y}"/><text class="ylab" x="${pad.l-8}" y="${y+3}" text-anchor="end">${money(mx*f)}</text>`; });
+    data.forEach((d,i)=>{ const bh=(d.amount/mx)*(H-pad.t-pad.b); const x=pad.l+i*bw, y=H-pad.b-bh;
+      const dim=lobFilter.year && d.year!==lobFilter.year;
+      h+=`<rect class="bar lob${dim?' dim':''}" data-y="${d.year}" data-i="${i}" x="${x+.6}" y="${y}" width="${Math.max(1,bw-1.2)}" height="${bh}"></rect>`;
+      if(d.half==='H1') h+=`<text x="${x+bw}" y="${H-9}" text-anchor="middle">${d.year}</text>`; });
+    svg.innerHTML=h;
+    const wrap=svg.parentElement; const rects=[...svg.querySelectorAll('rect.bar')];
+    rects.forEach(r=>{
+      r.addEventListener('mouseenter',()=>{ const d=data[+r.dataset.i];
+        tip.innerHTML=`<div class="tmon">${d.year} · ${d.half==='H2'?'Jul–Dec':'Jan–Jun'}</div><div class="ttot">${full(d.amount)}</div>`+
+          `<div class="trow" style="opacity:.65">spent lobbying Albany</div>`+
+          `<div class="trow" style="opacity:.55;margin-top:6px">Click to filter to ${d.year}</div>`;
+        const br=r.getBoundingClientRect(), wr=wrap.getBoundingClientRect();
+        let left=br.left-wr.left+br.width/2-118; left=Math.max(4,Math.min(left,wrap.clientWidth-240));
+        tip.style.left=left+'px'; tip.style.top=(br.top-wr.top-tip.offsetHeight-8)+'px'; tip.classList.add('on'); });
+      r.addEventListener('mouseleave',()=>tip.classList.remove('on'));
+      r.addEventListener('click',()=>{ lobFilter.year=(lobFilter.year===r.dataset.y)?'':r.dataset.y; tip.classList.remove('on'); lobApply(); });
+    });
+  }
+  function lobApply(){ $('hero-num').textContent=full(lobTotalShown()); lobDonorBox(); lobTimeline(); lobGrid(); }
+  function ensureLobbying(cb){
+    if(lobLoaded){ cb(); return; }
+    $('hdt-grid').innerHTML='<p class="hdt-empty">Loading lobbying data…</p>';
+    fetch('data/ny_healthcare_lobbying.json?v='+Date.now()).then(r=>r.json()).then(d=>{ L=d; lobLoaded=true; cb(); })
+      .catch(e=>{ $('hdt-grid').innerHTML='<p class="hdt-empty">Could not load lobbying data.</p>'; console.error(e); });
+  }
+  function lobBars(pairs){ const mx=Math.max(1,...pairs.map(p=>p[1]));
+    return pairs.map(([lab,v])=>`<div class="hdt-bar-row"><div class="hdt-bar-label">${escH(lab)}</div>
+      <div class="hdt-bar-track"><div class="hdt-bar-fill lob" style="width:${(v/mx*100).toFixed(0)}%"></div></div>
+      <div class="hdt-bar-val">${money(v)}</div></div>`).join(''); }
+  function lobSheet(e){
+    const yrPairs=lobYears().filter(y=>e.by_year[y]).map(y=>[y,e.by_year[y].total]);
+    const firmPairs=(e.top_lobbyists||[]).map(f=>[f.firm,f.amount]);
+    const names=(e.client_names||[]).map(n=>`<span class="hdt-chip">${escH(n)}</span>`).join('');
+    return `<div class="hdt-sheet-bar"><span>Created by NYC-DSA Healthcare Working Group</span><button data-close>×</button></div>
+      <div class="hdt-sheet-top hdt-sheet-top-nophoto">
+        <div class="hdt-sheet-info">
+          <div class="hdt-tags"><span class="hdt-tag chamber lob">${escH(LOBSEC[e.sector]||e.sector)}</span>${e.matched?'':'<span class="hdt-tag status fcand">unverified roll-up</span>'}</div>
+          <div class="hdt-sheet-name">${escH(e.entity)}</div>
+          <div class="hdt-sheet-place">NY State lobbying · 2019–present · ${(e.client_names||[]).length} filing name${(e.client_names||[]).length===1?'':'s'}</div>
+        </div>
+      </div>
+      <div class="hdt-sheet-total lob"><div class="lbl">Total spent lobbying New York State</div><div class="big">${full(e.total)}</div></div>
+      <div class="hdt-sheet-pct">${full(e.total_comp)} in lobbyist compensation + ${full(e.total_exp)} in expenses</div>
+      <div class="hdt-sheet-body">
+        <h4>By year</h4><div class="hdt-secbars">${lobBars(yrPairs)||'<p class="hdt-sub">No yearly detail.</p>'}</div>
+        ${firmPairs.length?`<h4>Top lobbying firms hired</h4><div class="hdt-secbars">${lobBars(firmPairs)}</div>`:''}
+        <h4>Filing names (${(e.client_names||[]).length})</h4><div class="hdt-chips">${names}</div>
+        <div class="hdt-share"><button data-copy>⧉ Copy link</button><button data-close>Close</button></div>
+      </div>`;
+  }
+  function openLobModal(key){
+    const e=(L&&L.entities||[]).find(x=>x.entity===key); if(!e)return;
+    const el=$('hdt-sheet'); el.innerHTML=lobSheet(e);
+    $('hdt-modal').classList.add('on'); document.body.style.overflow='hidden'; el.scrollTop=0;
+    location.hash='l='+encodeURIComponent(key);
+    el.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeModal);
+    const cp=el.querySelector('[data-copy]'); if(cp) cp.onclick=()=>{ try{navigator.clipboard.writeText(location.href);}catch(_){} };
+  }
+  function setLobChrome(on){
+    // Lobbying keeps the over-time chart + biggest-spenders box (its own data),
+    // but hides the donation-only date/branch/party filter bar.
+    $('hdt-filterbar').style.display = on?'none':'';
+    document.querySelector('.hdt-stripe').classList.toggle('lobbying', on);
+    if(tlHintEl) tlHintEl.innerHTML = on ? 'Each bar is a half-year reporting period (NY lobbying is filed twice a year). Click a year to filter.' : HINT0;
+    $('hdt-csv').setAttribute('href', on ? 'data/ny_healthcare_lobbying.csv' : CSV0.href);
+    $('hdt-csv').textContent = on ? '↓ Download lobbying data (CSV)' : CSV0.text;
+    if(on){
+      $('hdt-head').innerHTML='The healthcare industry has spent <span class="num" id="hero-num">—</span> lobbying New York State';
+      $('hdt-lede').textContent='Beyond campaign donations, healthcare corporations, hospitals, insurers, and trade groups spend heavily to lobby Albany directly. These are their reported New York State lobbying expenditures (compensation plus expenses) since 2019. Labor unions are excluded.';
+    } else {
+      $('hdt-head').innerHTML=HEAD0; $('hdt-lede').innerHTML=LEDE0;
+      const dbt=$('db-top'); if(dbt) dbt.classList.remove('lob');
+    }
+  }
+
   function deeplink(){ const h=location.hash.slice(1); if(!h)return;
     if(h.startsWith('c=')){ setMode('contributors'); openModal(decodeURIComponent(h.slice(2))); }
     else if(h.startsWith('u=')){ setMode('unions'); openModal(decodeURIComponent(h.slice(2)),'unions'); }
+    else if(h.startsWith('l=')){ setMode('lobbying'); const k=decodeURIComponent(h.slice(2)); ensureLobbying(()=>openLobModal(k)); }
     else if(h.startsWith('r=')){ openModal(decodeURIComponent(h.slice(2))); } }
 
   fetch('data/healthcare_donations.json?v='+Date.now()).then(r=>r.json()).then(data=>{

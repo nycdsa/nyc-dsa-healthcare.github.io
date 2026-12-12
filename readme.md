@@ -164,6 +164,39 @@ THEME = "path/to/theme"
 
 Or specify a GitHub repo in the GitHub Actions Workflow (see `.github/workflows/pelican.yml`).
 
+## Donations Tracker — update history
+
+Running log of the user-facing "tool updates" shown on the Healthcare Donations
+Tracker page. The on-page changelog only shows the most recent entry; older
+entries are retired from the page and kept here for the record.
+
+### Saturday, December 12, 2026
+- **Lobbying data added (major change).** Now track how much healthcare
+  organizations spend lobbying New York State government, drawn from the
+  semi-annual reports filed with the NYS Commission on Ethics and
+  Lobbying in Government. Filings don't show exactly who was lobbied, but reveal
+  the sheer amount of capital healthcare organizations pour into Albany to get
+  policy decisions made in their favor.
+- **Data refreshed through December 2026.** Donation figures current as of early
+  December 2026. November looks lighter than other months because of a reporting
+  lag combined with the drop in spending that typically follows an election.
+- **Lobbying reporting lag.** July–December 2026 lobbying activity is not
+  reported until mid-January 2027, so it is not yet reflected.
+
+### Sunday, September 27, 2026
+- **Party committees added (major change).** Began tracking healthcare-industry
+  money to the Democratic and Republican state, county, Senate, and Assembly
+  campaign committees. Because state law lets these committees accept nearly
+  unlimited contributions, corporations and industry PACs funnel most of their
+  political money through them rather than giving to individual candidates, who
+  face strict limits. Capturing that flow made the overall total jump sharply
+  (~$9 million to ~$31 million).
+- **Unions are now separate.** Union donations shown as their own set of
+  contributors with their own total, not counted in the healthcare-industry
+  figure. Unions tracked: SEIU, CWA, NYSNA, DC37, UFT, and Doctors Council.
+- **Healthcare share added.** Each recipient now shows what percentage of all
+  the money they raised comes from the healthcare industry.
+
 ## License
 
 [Your license here]
