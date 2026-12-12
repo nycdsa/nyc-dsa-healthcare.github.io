@@ -1,0 +1,124 @@
+<script>
+/* "Save image (PNG)" for a card: a 1080 x 1920 (full phone screen) picture drawn on a canvas.
+   Solid red, edge to edge: logos and name at the top, address and source at the bottom, and the
+   photo, name and total sized to fill everything in between. Mirrors the federal tracker's
+   share module (_fdt_share.html); the only state-specific part is the NY Health Act block. */
+window.HDTShare=(()=>{
+  const W=1080, H=1920, M=52;
+  const HCWG="{{ SITEURL }}/theme/images/nycdsa-hcwg-logo.png", ROSE="{{ SITEURL }}/theme/images/dsa-rose.png", SITE="healthcare.socialists.nyc";
+  const css=(v,d)=>(getComputedStyle(document.documentElement).getPropertyValue(v)||'').trim()||d;
+  const SERIF='"Playfair Display", Georgia, serif', SANS='"Source Sans 3", system-ui, sans-serif';
+
+  const load=src=>new Promise(res=>{ const i=new Image(); if(/^https?:\/\//.test(src)&&!src.startsWith(location.origin)) i.crossOrigin='anonymous';
+    const t=setTimeout(()=>res(null),5000); i.onload=()=>{clearTimeout(t);res(i);}; i.onerror=()=>{clearTimeout(t);res(null);}; i.src=src; });
+  const firstImage=async list=>{ for(const s of list||[]){ const i=await load(s); if(i) return i; } return null; };
+
+  /* the logo files are black on transparent with wide margins: turn them white and trim the margins */
+  function whiteLogo(img){
+    const n=600, c=document.createElement('canvas'); c.width=c.height=n; const x=c.getContext('2d'); x.drawImage(img,0,0,n,n);
+    const d=x.getImageData(0,0,n,n), p=d.data; let l=n,t=n,r=0,b=0;
+    for(let i=0;i<p.length;i+=4){ p[i]=255-p[i]; p[i+1]=255-p[i+1]; p[i+2]=255-p[i+2];
+      if(p[i+3]>20){ const q=i/4, u=q%n, v=(q-u)/n; if(u<l)l=u; if(u>r)r=u; if(v<t)t=v; if(v>b)b=v; } }
+    x.putImageData(d,0,0); return {c,l,t,w:Math.max(1,r-l+1),h:Math.max(1,b-t+1)};
+  }
+  function placeLogo(x,g,left,top,size){ const k=Math.min(size/g.w,size/g.h), w=g.w*k, h=g.h*k; x.drawImage(g.c,g.l,g.t,g.w,g.h,left+(size-w)/2,top+(size-h)/2,w,h); }
+  function box(x,l,t,w,h,r){ x.beginPath(); x.moveTo(l+r,t); x.arcTo(l+w,t,l+w,t+h,r); x.arcTo(l+w,t+h,l,t+h,r); x.arcTo(l,t+h,l,t,r); x.arcTo(l,t,l+w,t,r); x.closePath(); }
+  function wrap(x,text,max){ const out=[]; let line=''; for(const w of String(text).split(/\s+/)){ const t=line?line+' '+w:w; if(x.measureText(t).width>max&&line){ out.push(line); line=w; } else line=t; } if(line) out.push(line); return out; }
+  /* largest font size (<= start) at which the text fits in `lines` lines of width `max` */
+  function fit(x,text,font,start,min,max,lines){ let s=start, out; for(;;){ x.font=font(s); out=wrap(x,text,max); if((out.length<=lines&&out.every(l=>x.measureText(l).width<=max))||s<=min) return {size:s,lines:out.slice(0,lines)}; s-=2; } }
+
+  async function draw(spec){
+    if(document.fonts) await Promise.all([`900 80px ${SERIF}`,`700 34px ${SANS}`,`600 28px ${SANS}`].map(f=>document.fonts.load(f).catch(()=>{})));
+    const cream=css('--cream','#F5F0E8'), ink=css('--ink','#1A1208'), red=css('--red','#C8102E'), accent=spec.accent||red;
+    const cv=document.createElement('canvas'); cv.width=W; cv.height=H; const x=cv.getContext('2d');
+    x.textAlign='center'; x.textBaseline='alphabetic';
+    x.fillStyle=red; x.fillRect(0,0,W,H);
+    const person=spec.kind==='person', inner=W-2*M;
+
+    // header: DSA rose, the working group's name (centred), working group logo
+    const [rose,hcwg]=await Promise.all([load(ROSE),load(HCWG)]), L=184;
+    if(rose) placeLogo(x,whiteLogo(rose),M,M,L);
+    if(hcwg) placeLogo(x,whiteLogo(hcwg),W-M-L,M,L);
+    x.fillStyle='#fff';
+    const room=inner-2*(L+22), head=['NYC-DSA Healthcare','Working Group'];
+    const hs=Math.min(...head.map(t=>fit(x,t,s=>`900 ${s}px ${SERIF}`,60,30,room,1).size));
+    x.font=`900 ${hs}px ${SERIF}`; head.forEach((t,i)=>x.fillText(t,W/2,M+L/2-hs*.22+i*hs*1.16));
+
+    // footer
+    x.font=`900 44px ${SERIF}`; x.fillText(SITE,W/2,H-M-44);
+    x.font=`600 30px ${SANS}`; x.fillStyle='rgba(255,255,255,.88)'; x.fillText(spec.source,W/2,H-M);
+    const top=M+L+34, bottom=H-M-44-62;
+
+    // everything between: measure first, then draw
+    const blocks=[]; const add=(h,fn,space=0)=>blocks.push({h,fn,space});
+    const nm=fit(x,spec.name,s=>`900 ${s}px ${SERIF}`,person?100:184,48,inner,person?2:5), lh=Math.round(nm.size*1.1);
+    const nameBlock=()=>add(nm.lines.length*lh,y=>{ x.fillStyle='#fff'; x.font=`900 ${nm.size}px ${SERIF}`; nm.lines.forEach((l,i)=>x.fillText(l,W/2,y+i*lh+nm.size*.86)); },person?20:0);
+    let photoBlock=null, img=null;
+    if(person){
+      img=await firstImage(spec.photo);
+      photoBlock={h:0,space:0,fn:y=>{ const ph=photoBlock.h-20, pw=ph*9/11, l=(W-pw)/2, t=y+10;
+        x.save(); x.shadowColor='rgba(0,0,0,.35)'; x.shadowBlur=40; x.shadowOffsetY=18; x.fillStyle='#fff'; box(x,l-10,t-10,pw+20,ph+20,26); x.fill(); x.restore();
+        x.save(); box(x,l,t,pw,ph,18); x.clip(); x.fillStyle=cream; x.fillRect(l,t,pw,ph);
+        if(img){ const k=Math.max(pw/img.width,ph/img.height), w=img.width*k, h=img.height*k; x.drawImage(img,l+(pw-w)/2,t+(ph-h)*.3,w,h); }
+        else { x.fillStyle=ink; x.font=`900 ${Math.round(ph*.3)}px ${SERIF}`; x.fillText(spec.initials||'',W/2,t+ph/2+ph*.1); }
+        x.restore(); }};
+      blocks.push(photoBlock);
+    }
+    nameBlock();
+    if(person){
+      const party=(spec.party||'').toUpperCase(), office=(spec.office||'').toUpperCase();
+      x.font=`700 36px ${SANS}`; const pw=party?x.measureText(party).width+48:0, ow=x.measureText(office).width, one=pw+(pw?22:0)+ow<=inner;
+      add(one?58:112,y=>{ x.font=`700 36px ${SANS}`; const col=spec.partyCode==='DEM'?'#1565C0':spec.partyCode==='REP'?red:ink;
+        const pill=(l,t)=>{ x.fillStyle='#fff'; box(x,l,t,pw,58,29); x.fill(); x.fillStyle=col; x.fillText(party,l+pw/2,t+41); };
+        if(one){ const l=(W-(pw+(pw?22:0)+ow))/2; if(pw) pill(l,y); x.fillStyle='#fff'; x.textAlign='left'; x.fillText(office,l+pw+(pw?22:0),y+41); x.textAlign='center'; }
+        else { if(pw) pill((W-pw)/2,y); x.fillStyle='#fff'; x.fillText(office,W/2,y+104); } },20);
+    }
+    // the total, on cream so it is the thing the eye lands on
+    const ssize=person?36:54, step=ssize+12, pad=person?0:96;   // organizations have no photo: bigger box
+    x.font=`700 ${ssize}px ${SANS}`; const scope=wrap(x,(spec.scope||'').toUpperCase(),inner-80).slice(0,3);
+    const am=fit(x,spec.total,s=>`900 ${s}px ${SERIF}`,person?186:260,80,inner-60,1);
+    const th=30+am.size+18+scope.length*step+22+pad*2;
+    add(th,y=>{ x.fillStyle=cream; box(x,M,y,inner,th,26); x.fill();
+      x.fillStyle=accent; x.font=`900 ${am.size}px ${SERIF}`; x.fillText(spec.total,W/2,y+pad+26+am.size*.84);
+      x.fillStyle=ink; x.font=`700 ${ssize}px ${SANS}`; scope.forEach((l,i)=>x.fillText(l,W/2,y+pad+30+am.size+18+ssize*.9+i*step)); },person?28:80);
+    // NY Health Act cosponsorship (people only)
+    if(person&&spec.nyha){
+      const n=spec.nyha, yes=n.status==='supports', na=n.status==='na';
+      const title=yes?'✓ COSPONSORS THE NY HEALTH ACT':na?'NOT CURRENTLY IN OFFICE':'✕ HAS NOT COSPONSORED THE NY HEALTH ACT';
+      const sub=na?'Only sitting legislators can cosponsor the NY Health Act':'New York Health Act · statewide single-payer';
+      add(142,y=>{ box(x,M,y,inner,142,24); x.fillStyle=yes?'#1b7a3d':ink; x.fill(); if(yes){ x.lineWidth=6; x.strokeStyle='#fff'; x.stroke(); }
+        x.fillStyle='#fff'; const f=fit(x,title,s=>`700 ${s}px ${SANS}`,48,28,inner-50,1); x.font=`700 ${f.size}px ${SANS}`; x.fillText(title,W/2,y+66);
+        x.fillStyle='rgba(255,255,255,.88)'; x.font=`600 32px ${SANS}`; x.fillText(sub,W/2,y+114); },24);
+    }
+    if(spec.note){ x.font=`600 32px ${SANS}`; const lines=wrap(x,spec.note,inner-60).slice(0,3);
+      add(lines.length*42,y=>{ x.fillStyle='rgba(255,255,255,.9)'; x.font=`600 32px ${SANS}`; lines.forEach((l,i)=>x.fillText(l,W/2,y+32+i*42)); },30); }
+
+    const avail=bottom-top, used=()=>blocks.reduce((s,b,i)=>s+b.h+(i?b.space:0),0);
+    // the photo takes whatever height the words leave, up to the widest frame that fits
+    if(photoBlock) photoBlock.h=Math.max(360,Math.min(avail-used(),(inner-20)*11/9+20));
+    const need=used(), k=Math.min(1,avail/need);        // a very long name shrinks everything together
+    x.save(); x.translate(W/2*(1-k),top+Math.max(0,(avail-need*k)/2)); x.scale(k,k);
+    let y=0; blocks.forEach((b,i)=>{ y+=i?b.space:0; b.fn(y); y+=b.h; }); x.restore();
+    return cv;
+  }
+
+  async function save(spec,btn){
+    const label=btn.textContent; btn.disabled=true; btn.textContent='Creating image…';
+    try{
+      const cv=await draw(spec);
+      const blob=await new Promise((res,rej)=>cv.toBlob(b=>b?res(b):rej(new Error('no image')),'image/png'));
+      window.HDTShare.last=cv;
+      const file=new File([blob],spec.filename,{type:'image/png'});
+      // phones: the share sheet offers "Save image" and the social apps; elsewhere download the file
+      if(matchMedia('(pointer: coarse)').matches&&navigator.canShare&&navigator.canShare({files:[file]})){
+        try{ await navigator.share({files:[file]}); btn.textContent=label; btn.disabled=false; return; }
+        catch(e){ if(e.name==='AbortError'){ btn.textContent=label; btn.disabled=false; return; } }
+      }
+      const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=spec.filename; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+      btn.textContent='✓ Saved';
+    }catch(e){ console.error(e); btn.textContent='Could not create the image'; }
+    setTimeout(()=>{ btn.textContent=label; btn.disabled=false; },1800);
+  }
+  return {draw,save};
+})();
+</script>

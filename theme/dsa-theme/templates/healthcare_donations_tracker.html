@@ -113,6 +113,7 @@
 {% endblock %}
 
 {% block scripts %}
+{% include "_hdt_share.html" %}
 <script>
 (function(){
   let D=null, MODE='recipients';
@@ -646,7 +647,7 @@
         <div class="hdt-scrolllist">${listHTML}</div>
         <h4>Money by sector</h4><div class="hdt-secbars">${secUnionBars(bySec,byUnion)}</div>
         <h4>Over time</h4>${miniTL(quarterly,'Biggest donor')}
-        <div class="hdt-share"><button data-copy>⧉ Copy link</button><button data-close>Close</button></div>
+        <div class="hdt-share"><button data-png>↓ Save image (PNG)</button><button data-close>Close</button></div>
       </div>`;
   }
   function profileBlock(d){
@@ -718,7 +719,68 @@
         <div class="hdt-scrolllist">${listHTML}</div>
         <h4>Over time</h4>${miniTL(quarterly)}
         ${profileBlock(d)}
-        <div class="hdt-share"><button data-copy>⧉ Copy link</button><button data-close>Close</button></div></div>`;
+        <div class="hdt-share"><button data-png>↓ Save image (PNG)</button><button data-close>Close</button></div></div>`;
+  }
+  // ---------- SHARE IMAGE (PNG) — mirrors the federal tracker ----------
+  const cssVar=(v,d)=>(getComputedStyle(document.documentElement).getPropertyValue(v)||'').trim()||d;
+  const shareFile=n=>'hcwg-ny-'+slug(n)+'.png';
+  const OFFICE_TITLE_S={state_senate:'State Senator',assembly:'Assembly Member',governor:'Governor'};
+  const OFFICE_RUN_S={state_senate:'State Senate',assembly:'State Assembly',governor:'Governor'};
+  function personOfficeShare(c){
+    const pos=c.position, base=OFFICE_TITLE_S[pos]||'', st=c.status;
+    let title = st==='incumbent'?base
+      : st==='former_legislator'?('Former '+(base||'legislator'))
+      : (st==='current_candidate'||st==='candidate')?('Candidate for '+(OFFICE_RUN_S[pos]||'office'))
+      : st==='former_candidate'?('Former candidate · '+(OFFICE_RUN_S[pos]||'office'))
+      : base;
+    const where = pos==='governor'?'':(c.district?('District '+c.district):'');
+    return [title,where].filter(Boolean).join(' · ');
+  }
+  function shareSrc(){ const dw=D.meta.date_window||{}, t=dw.end||D.meta.generated;
+    let when=''; if(t){ const d=new Date(t+'T12:00:00'); if(!isNaN(d)) when=' · as of '+d.toLocaleDateString('en-US',{month:'short',year:'numeric'}); }
+    return 'via NY State Board of Elections'+when; }
+  function sharePeriod(){ return (MFILT.from||MFILT.to)
+      ? [MFILT.from,MFILT.to].filter(Boolean).map(d=>d.slice(0,4)).join('–')
+      : (D.meta.date_window?D.meta.date_window.start.slice(0,4)+'–'+D.meta.date_window.end.slice(0,4):''); }
+  function shareSpec(){
+    const el=$('hdt-sheet'), bt=el.querySelector('.hdt-sheet-total .big');
+    const total=bt?bt.textContent.trim():'', sel=MODAL.sel;
+    if(MODAL.mode==='recipients'){
+      const c=D.candidates.find(x=>x.candidate_name===MODAL.key); if(!c) return null;
+      const person=c.position!=='party_committee';
+      const who = sel? sel.v : (MFILT.sector? (SECTOR_PHRASE[MFILT.sector]||LAB[MFILT.sector]||'the healthcare industry') : 'the healthcare industry');
+      const per=sharePeriod();
+      const spec={ kind:person?'person':'org', name:c.candidate_name, total,
+        scope:'from '+who+(per?' · '+per:''), note:'', source:shareSrc(),
+        accent:cssVar('--red','#C8102E'), filename:shareFile(c.candidate_name) };
+      if(person){
+        spec.initials=initials(c.candidate_name);
+        const p=(c.party||''); spec.party=p; spec.partyCode=p.charAt(0).toUpperCase()==='D'?'DEM':p.charAt(0).toUpperCase()==='R'?'REP':'';
+        spec.office=personOfficeShare(c);
+        const s=slug(c.candidate_name); spec.photo=[`images/legislators/${s}.jpg`,`images/legislators/${s}.png`];
+        const v=(c.nyha_advocate||'').toLowerCase(); if(v) spec.nyha={status:v==='supports'?'supports':'oppose'};
+      } else {
+        const ctrl=(typeof CONTROLLERS!=='undefined')&&CONTROLLERS[c.candidate_name];
+        spec.note = ctrl ? ('Controlled by '+ctrl+' — giving here functions as support for them.') : (c.party_note||'');
+      }
+      return spec;
+    }
+    const uni=MODAL.mode==='unions';
+    const d = uni ? ((D.union&&D.union.donors)||[]).find(x=>x.name===MODAL.key) : D.donors.find(x=>x.name===MODAL.key);
+    const who = sel? sel.v : 'NY State campaigns';
+    return { kind:'org', name:(d?d.name:MODAL.key), total,
+      scope:(uni?'in union money ':'')+'given to '+who,
+      note:uni?'Union money is shown separately and is not counted in the healthcare-industry total.':'',
+      source:shareSrc(), accent:uni?cssVar('--lav','#7C5CBF'):cssVar('--red','#C8102E'),
+      filename:shareFile(d?d.name:MODAL.key) };
+  }
+  function lobShareSpec(e){
+    return { kind:'org', name:e.entity, total:full(e.total),
+      scope:'spent lobbying New York State · 2019–present',
+      note:'All NY State lobbying this organization reported, on any issue.',
+      source:'via NYS Commission on Ethics and Lobbying in Government',
+      accent:cssVar('--teal','')||cssVar('--lob','')||'#0E7C7B',
+      filename:'hcwg-ny-lobby-'+slug(e.entity)+'.png' };
   }
   function renderSheet(){
     const el=$('hdt-sheet');
@@ -745,7 +807,7 @@
       if(k==='n'){ setMode('contributors'); openModal(v); } else if(k==='c'){ setMode('recipients'); openModal(v); } });
     const sl=el.querySelector('.hdt-scrolllist'); if(sl){ requestAnimationFrame(()=>updateFade(sl)); sl.addEventListener('scroll',()=>updateFade(sl)); }
     el.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeModal);
-    const cp=el.querySelector('[data-copy]'); if(cp) cp.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(location.href);cp.textContent='✓ Copied';setTimeout(()=>cp.textContent='⧉ Copy link',1500);};
+    const png=el.querySelector('[data-png]'); if(png) png.onclick=()=>{ const sp=shareSpec(); if(sp) window.HDTShare.save(sp,png); };
   }
   function openModal(key, mode){
     mode = mode || MODE;
@@ -928,7 +990,7 @@
         <h4>By year</h4><div class="hdt-secbars">${lobBars(yrPairs)||'<p class="hdt-sub">No yearly detail.</p>'}</div>
         ${firmPairs.length?`<h4>Top lobbying firms hired</h4><div class="hdt-secbars">${lobBars(firmPairs)}</div>`:''}
         <h4>Filing names (${(e.client_names||[]).length})</h4><div class="hdt-chips">${names}</div>
-        <div class="hdt-share"><button data-copy>⧉ Copy link</button><button data-close>Close</button></div>
+        <div class="hdt-share"><button data-png>↓ Save image (PNG)</button><button data-close>Close</button></div>
       </div>`;
   }
   function openLobModal(key){
@@ -937,7 +999,7 @@
     $('hdt-modal').classList.add('on'); document.body.style.overflow='hidden'; el.scrollTop=0;
     location.hash='l='+encodeURIComponent(key);
     el.querySelectorAll('[data-close]').forEach(b=>b.onclick=closeModal);
-    const cp=el.querySelector('[data-copy]'); if(cp) cp.onclick=()=>{ try{navigator.clipboard.writeText(location.href);}catch(_){} };
+    const png=el.querySelector('[data-png]'); if(png) png.onclick=()=>window.HDTShare.save(lobShareSpec(e),png);
   }
   function setLobChrome(on){
     // Lobbying keeps the over-time chart + biggest-spenders box (its own data),
