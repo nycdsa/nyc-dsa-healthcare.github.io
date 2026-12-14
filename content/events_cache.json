@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "action_network:8070e9e1-6e49-44f5-9797-cbfc888247d9",
-      "name": "Healthcare Working Group Winter Social",
-      "date": "2026-12-13T14:00:00Z",
-      "date_formatted": "2:00 PM, Sunday December 13, 2026",
-      "month_year": "2026-12",
-      "month_label": "December 2026",
-      "status": "confirmed",
-      "description": "<p>Join us for a Winter social!</p>",
-      "browser_url": "https://actionnetwork.org/events/healthcare-working-group-winter-social",
-      "signup_url": "https://actionnetwork.org/events/healthcare-working-group-winter-social",
-      "location": "113 N 3rd St",
-      "borough": "Brooklyn"
-    },
-    {
       "id": "action_network:77307f2b-a1e7-46bd-8c9c-b063ec8e784a",
       "name": "Comms Committee: NYHA 101 Video Working Session",
       "date": "2026-12-16T18:00:00Z",
@@ -78,7 +64,7 @@
       "month_year": "2026-12",
       "month_label": "December 2026",
       "status": "confirmed",
-      "description": "<div><strong>Join us Sunday, Dec 20 for our 3rd NYHA Labor Power Mapping with Senator Gustavo Rivera!</strong></div><div><br></div><div>We\u2019re bringing together NYC union members and advocates to learn and practice power mapping! We\u2019ll look at our unions / workplaces, identify existing relationships, and identify where we already have relationships or where we need to build them.</div><div><br></div><div>We\u2019ll be working through our actual unions and workplaces, <strong>so please bring a laptop!</strong></div><div><br></div><div>\ud83d\udcc5 Sunday, Dec 20</div><div>\u23f0 1 PM - 3PM</div><div>\ud83d\udccd DSA Midtown, 315 W 35th St</div><div>\ud83d\udcbb Bring your laptop</div><div><br></div><div>Due to the nature of this work, this session is in person only</div>",
+      "description": "<div><strong>Join us Sunday, Dec 20 for our 3rd NYHA Labor Power Mapping with Senator Gustavo Rivera!</strong></div><div><br></div><div><strong></strong>\ud83d\udcc5 Sunday, December 20, 2026</div><p>\u23f0 1:00\u20133:00 PM<br>\ud83d\udccd NYC-DSA Office<br>315 West 35th Street, 10th Floor<br>New York, NY 10001</p><p>As Chair of the Senate Health Committee and lead Senate sponsor of the New York Health Act (NYHA), Senator Gustavo Rivera has been a champion of universal healthcare. We are honored to have him join us!</p><p>During this interactive workshop, we\u2019ll map our existing network of rank-and-file labor support for the New York Health Act and discuss plans for grassroots organizing in Albany in 2027.</p><p>We\u2019ll also discuss how to continue our local, rank-and-file organizing work and the upcoming legislative session.</p><p><strong>RSVP:</strong><br>https://actionnetwork.org/events/nyha-labor-power-mapping-with-senator-gustavo-rivera</p><p>Looking forward to seeing everyone!</p><p><br></p><div></div>",
       "browser_url": "https://actionnetwork.org/events/nyha-labor-power-mapping-with-senator-gustavo-rivera",
       "signup_url": "https://actionnetwork.org/events/nyha-labor-power-mapping-with-senator-gustavo-rivera",
       "location": "315 W 35th St",
@@ -196,29 +182,14 @@
           {
             "day": 13,
             "in_month": true,
-            "events": [
-              {
-                "id": "action_network:8070e9e1-6e49-44f5-9797-cbfc888247d9",
-                "name": "Healthcare Working Group Winter Social",
-                "date": "2026-12-13T14:00:00Z",
-                "date_formatted": "2:00 PM, Sunday December 13, 2026",
-                "month_year": "2026-12",
-                "month_label": "December 2026",
-                "status": "confirmed",
-                "description": "<p>Join us for a Winter social!</p>",
-                "browser_url": "https://actionnetwork.org/events/healthcare-working-group-winter-social",
-                "signup_url": "https://actionnetwork.org/events/healthcare-working-group-winter-social",
-                "location": "113 N 3rd St",
-                "borough": "Brooklyn"
-              }
-            ],
-            "is_today": true
+            "events": [],
+            "is_today": false
           },
           {
             "day": 14,
             "in_month": true,
             "events": [],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 15,
@@ -324,7 +295,7 @@
                 "month_year": "2026-12",
                 "month_label": "December 2026",
                 "status": "confirmed",
-                "description": "<div><strong>Join us Sunday, Dec 20 for our 3rd NYHA Labor Power Mapping with Senator Gustavo Rivera!</strong></div><div><br></div><div>We\u2019re bringing together NYC union members and advocates to learn and practice power mapping! We\u2019ll look at our unions / workplaces, identify existing relationships, and identify where we already have relationships or where we need to build them.</div><div><br></div><div>We\u2019ll be working through our actual unions and workplaces, <strong>so please bring a laptop!</strong></div><div><br></div><div>\ud83d\udcc5 Sunday, Dec 20</div><div>\u23f0 1 PM - 3PM</div><div>\ud83d\udccd DSA Midtown, 315 W 35th St</div><div>\ud83d\udcbb Bring your laptop</div><div><br></div><div>Due to the nature of this work, this session is in person only</div>",
+                "description": "<div><strong>Join us Sunday, Dec 20 for our 3rd NYHA Labor Power Mapping with Senator Gustavo Rivera!</strong></div><div><br></div><div><strong></strong>\ud83d\udcc5 Sunday, December 20, 2026</div><p>\u23f0 1:00\u20133:00 PM<br>\ud83d\udccd NYC-DSA Office<br>315 West 35th Street, 10th Floor<br>New York, NY 10001</p><p>As Chair of the Senate Health Committee and lead Senate sponsor of the New York Health Act (NYHA), Senator Gustavo Rivera has been a champion of universal healthcare. We are honored to have him join us!</p><p>During this interactive workshop, we\u2019ll map our existing network of rank-and-file labor support for the New York Health Act and discuss plans for grassroots organizing in Albany in 2027.</p><p>We\u2019ll also discuss how to continue our local, rank-and-file organizing work and the upcoming legislative session.</p><p><strong>RSVP:</strong><br>https://actionnetwork.org/events/nyha-labor-power-mapping-with-senator-gustavo-rivera</p><p>Looking forward to seeing everyone!</p><p><br></p><div></div>",
                 "browser_url": "https://actionnetwork.org/events/nyha-labor-power-mapping-with-senator-gustavo-rivera",
                 "signup_url": "https://actionnetwork.org/events/nyha-labor-power-mapping-with-senator-gustavo-rivera",
                 "location": "315 W 35th St",
