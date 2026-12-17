@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "action_network:77307f2b-a1e7-46bd-8c9c-b063ec8e784a",
-      "name": "Comms Committee: NYHA 101 Video Working Session",
-      "date": "2026-12-16T18:00:00Z",
-      "date_formatted": "6:00 PM, Wednesday December 16, 2026",
-      "month_year": "2026-12",
-      "month_label": "December 2026",
-      "status": "confirmed",
-      "description": "<p>Join the communications committee to ideate, script, and develop a pre-production plan for an elevated \"NYHA 101\" explainer video featuring Healthcare Working Group members. All backgrounds welcome. Will be hybrid with 2-hour time anticipated, but we can work longer should folks be motivated to do so! </p>",
-      "browser_url": "https://actionnetwork.org/events/comms-committee-nyha-101-video-working-session",
-      "signup_url": "https://actionnetwork.org/events/comms-committee-nyha-101-video-working-session",
-      "location": "315 West 35th Street",
-      "borough": "New York"
-    },
-    {
       "id": "action_network:c3a7d954-9d22-46df-9326-fb68e89cdc7b",
       "name": "Healthcare Working Group General Meeting ",
       "date": "2026-12-17T18:30:00Z",
@@ -41,6 +27,20 @@
       "signup_url": "https://actionnetwork.org/events/new-york-health-act-field-power-mapping-session",
       "location": "315 W 35th St",
       "borough": "New York"
+    },
+    {
+      "id": "action_network:6f64545e-5a09-48d7-b831-a8d068b603c0",
+      "name": "Phone Zap for Power Mapping with Gustavo Rivera",
+      "date": "2026-12-19T09:00:00Z",
+      "date_formatted": "9:00 AM, Saturday December 19, 2026",
+      "month_year": "2026-12",
+      "month_label": "December 2026",
+      "status": "confirmed",
+      "description": "<p>Spend 5 min of your day reminding members about the Power Mapping with Gustavo Rivera!</p>",
+      "browser_url": "https://actionnetwork.org/events/phone-zap-for-power-mapping-with-gustavo-rivera",
+      "signup_url": "https://actionnetwork.org/events/phone-zap-for-power-mapping-with-gustavo-rivera",
+      "location": "Virtual Event",
+      "borough": ""
     },
     {
       "id": "action_network:fd231b29-f946-41ec-b362-17f6b682f7ee",
@@ -200,23 +200,8 @@
           {
             "day": 16,
             "in_month": true,
-            "events": [
-              {
-                "id": "action_network:77307f2b-a1e7-46bd-8c9c-b063ec8e784a",
-                "name": "Comms Committee: NYHA 101 Video Working Session",
-                "date": "2026-12-16T18:00:00Z",
-                "date_formatted": "6:00 PM, Wednesday December 16, 2026",
-                "month_year": "2026-12",
-                "month_label": "December 2026",
-                "status": "confirmed",
-                "description": "<p>Join the communications committee to ideate, script, and develop a pre-production plan for an elevated \"NYHA 101\" explainer video featuring Healthcare Working Group members. All backgrounds welcome. Will be hybrid with 2-hour time anticipated, but we can work longer should folks be motivated to do so! </p>",
-                "browser_url": "https://actionnetwork.org/events/comms-committee-nyha-101-video-working-session",
-                "signup_url": "https://actionnetwork.org/events/comms-committee-nyha-101-video-working-session",
-                "location": "315 West 35th Street",
-                "borough": "New York"
-              }
-            ],
-            "is_today": true
+            "events": [],
+            "is_today": false
           },
           {
             "day": 17,
@@ -237,7 +222,7 @@
                 "borough": "Brooklyn"
               }
             ],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 18,
@@ -264,6 +249,20 @@
             "day": 19,
             "in_month": true,
             "events": [
+              {
+                "id": "action_network:6f64545e-5a09-48d7-b831-a8d068b603c0",
+                "name": "Phone Zap for Power Mapping with Gustavo Rivera",
+                "date": "2026-12-19T09:00:00Z",
+                "date_formatted": "9:00 AM, Saturday December 19, 2026",
+                "month_year": "2026-12",
+                "month_label": "December 2026",
+                "status": "confirmed",
+                "description": "<p>Spend 5 min of your day reminding members about the Power Mapping with Gustavo Rivera!</p>",
+                "browser_url": "https://actionnetwork.org/events/phone-zap-for-power-mapping-with-gustavo-rivera",
+                "signup_url": "https://actionnetwork.org/events/phone-zap-for-power-mapping-with-gustavo-rivera",
+                "location": "Virtual Event",
+                "borough": ""
+              },
               {
                 "id": "action_network:fd231b29-f946-41ec-b362-17f6b682f7ee",
                 "name": "Healthcare in FY28 Budget",
