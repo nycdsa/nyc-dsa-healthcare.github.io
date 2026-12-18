@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "action_network:c3a7d954-9d22-46df-9326-fb68e89cdc7b",
-      "name": "Healthcare Working Group General Meeting ",
-      "date": "2026-12-17T18:30:00Z",
-      "date_formatted": "6:30 PM, Thursday December 17, 2026",
-      "month_year": "2026-12",
-      "month_label": "December 2026",
-      "status": "confirmed",
-      "description": "<p>This will be virtual more info coming soon</p>",
-      "browser_url": "https://actionnetwork.org/events/healthcare-working-group-general-meeting-11",
-      "signup_url": "https://actionnetwork.org/events/healthcare-working-group-general-meeting-11",
-      "location": "1191 Bedford Ave",
-      "borough": "Brooklyn"
-    },
-    {
       "id": "action_network:40e85ce9-a5d1-43ce-92d7-c118d264ed47",
       "name": "New York Health Act Field Power Mapping Session ",
       "date": "2026-12-18T18:00:00Z",
@@ -206,23 +192,8 @@
           {
             "day": 17,
             "in_month": true,
-            "events": [
-              {
-                "id": "action_network:c3a7d954-9d22-46df-9326-fb68e89cdc7b",
-                "name": "Healthcare Working Group General Meeting ",
-                "date": "2026-12-17T18:30:00Z",
-                "date_formatted": "6:30 PM, Thursday December 17, 2026",
-                "month_year": "2026-12",
-                "month_label": "December 2026",
-                "status": "confirmed",
-                "description": "<p>This will be virtual more info coming soon</p>",
-                "browser_url": "https://actionnetwork.org/events/healthcare-working-group-general-meeting-11",
-                "signup_url": "https://actionnetwork.org/events/healthcare-working-group-general-meeting-11",
-                "location": "1191 Bedford Ave",
-                "borough": "Brooklyn"
-              }
-            ],
-            "is_today": true
+            "events": [],
+            "is_today": false
           },
           {
             "day": 18,
@@ -243,7 +214,7 @@
                 "borough": "New York"
               }
             ],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 19,
