@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "action_network:40e85ce9-a5d1-43ce-92d7-c118d264ed47",
-      "name": "New York Health Act Field Power Mapping Session ",
-      "date": "2026-12-18T18:00:00Z",
-      "date_formatted": "6:00 PM, Friday December 18, 2026",
-      "month_year": "2026-12",
-      "month_label": "December 2026",
-      "status": "confirmed",
-      "description": "<p>Help plan the field plan for the upcoming year for the New York Health Act! Let's look at who's who in Albany and City Council and plan how to move them. We want to make a tentative tabling, canvassing and community events plan for the next year after the changes to government leadership.</p>",
-      "browser_url": "https://actionnetwork.org/events/new-york-health-act-field-power-mapping-session",
-      "signup_url": "https://actionnetwork.org/events/new-york-health-act-field-power-mapping-session",
-      "location": "315 W 35th St",
-      "borough": "New York"
-    },
-    {
       "id": "action_network:6f64545e-5a09-48d7-b831-a8d068b603c0",
       "name": "Phone Zap for Power Mapping with Gustavo Rivera",
       "date": "2026-12-19T09:00:00Z",
@@ -55,6 +41,20 @@
       "signup_url": "https://actionnetwork.org/events/nyha-labor-power-mapping-with-senator-gustavo-rivera",
       "location": "315 W 35th St",
       "borough": "New York "
+    },
+    {
+      "id": "action_network:5624721e-d9ec-40e2-b134-0aefa717231c",
+      "name": "Y2K Healthcare Party: Countdown to Health Loss",
+      "date": "2026-12-30T20:00:00Z",
+      "date_formatted": "8:00 PM, Wednesday December 30, 2026",
+      "month_year": "2026-12",
+      "month_label": "December 2026",
+      "status": "confirmed",
+      "description": "<p>We're close to drastic Medicaid cuts so let's party like it's Y2K! The Healthcare Working Group is raising money to fight for the New York Health act by sending people to canvas the city and go on trips to Albany and talk to their legislators. In on the penultimate night before people lose their healthcare we party to get them back and keep them! Early 2000's/ late 90's attire not required but highly encouraged.</p><p>Suggested Donation at door of $25!</p>",
+      "browser_url": "https://actionnetwork.org/events/y2k-healthcare-party-countdown-to-health-loss",
+      "signup_url": "https://actionnetwork.org/events/y2k-healthcare-party-countdown-to-health-loss",
+      "location": "3493 Broadway ",
+      "borough": "New York"
     },
     {
       "id": "action_network:665b026d-2490-452c-9742-b47215e09046",
@@ -198,23 +198,8 @@
           {
             "day": 18,
             "in_month": true,
-            "events": [
-              {
-                "id": "action_network:40e85ce9-a5d1-43ce-92d7-c118d264ed47",
-                "name": "New York Health Act Field Power Mapping Session ",
-                "date": "2026-12-18T18:00:00Z",
-                "date_formatted": "6:00 PM, Friday December 18, 2026",
-                "month_year": "2026-12",
-                "month_label": "December 2026",
-                "status": "confirmed",
-                "description": "<p>Help plan the field plan for the upcoming year for the New York Health Act! Let's look at who's who in Albany and City Council and plan how to move them. We want to make a tentative tabling, canvassing and community events plan for the next year after the changes to government leadership.</p>",
-                "browser_url": "https://actionnetwork.org/events/new-york-health-act-field-power-mapping-session",
-                "signup_url": "https://actionnetwork.org/events/new-york-health-act-field-power-mapping-session",
-                "location": "315 W 35th St",
-                "borough": "New York"
-              }
-            ],
-            "is_today": true
+            "events": [],
+            "is_today": false
           },
           {
             "day": 19,
@@ -249,7 +234,7 @@
                 "borough": "Brooklyn"
               }
             ],
-            "is_today": false
+            "is_today": true
           }
         ],
         [
@@ -333,7 +318,22 @@
           {
             "day": 30,
             "in_month": true,
-            "events": [],
+            "events": [
+              {
+                "id": "action_network:5624721e-d9ec-40e2-b134-0aefa717231c",
+                "name": "Y2K Healthcare Party: Countdown to Health Loss",
+                "date": "2026-12-30T20:00:00Z",
+                "date_formatted": "8:00 PM, Wednesday December 30, 2026",
+                "month_year": "2026-12",
+                "month_label": "December 2026",
+                "status": "confirmed",
+                "description": "<p>We're close to drastic Medicaid cuts so let's party like it's Y2K! The Healthcare Working Group is raising money to fight for the New York Health act by sending people to canvas the city and go on trips to Albany and talk to their legislators. In on the penultimate night before people lose their healthcare we party to get them back and keep them! Early 2000's/ late 90's attire not required but highly encouraged.</p><p>Suggested Donation at door of $25!</p>",
+                "browser_url": "https://actionnetwork.org/events/y2k-healthcare-party-countdown-to-health-loss",
+                "signup_url": "https://actionnetwork.org/events/y2k-healthcare-party-countdown-to-health-loss",
+                "location": "3493 Broadway ",
+                "borough": "New York"
+              }
+            ],
             "is_today": false
           },
           {
