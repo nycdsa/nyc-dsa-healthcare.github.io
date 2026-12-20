@@ -1,34 +1,6 @@
 {
   "events": [
     {
-      "id": "action_network:6f64545e-5a09-48d7-b831-a8d068b603c0",
-      "name": "Phone Zap for Power Mapping with Gustavo Rivera",
-      "date": "2026-12-19T09:00:00Z",
-      "date_formatted": "9:00 AM, Saturday December 19, 2026",
-      "month_year": "2026-12",
-      "month_label": "December 2026",
-      "status": "confirmed",
-      "description": "<p>Spend 5 min of your day reminding members about the Power Mapping with Gustavo Rivera!</p><div><strong>Link</strong>: https://party-phone-bank-dec20.vercel.app</div><div><br></div><div><strong>Volunteer access code</strong>: 122026</div><div><br></div><div><strong>Instructions</strong>: Open the link, enter the volunteer code, and follow the on-screen instructions.</div>",
-      "browser_url": "https://actionnetwork.org/events/phone-zap-for-power-mapping-with-gustavo-rivera",
-      "signup_url": "https://actionnetwork.org/events/phone-zap-for-power-mapping-with-gustavo-rivera",
-      "location": "Virtual Event",
-      "borough": ""
-    },
-    {
-      "id": "action_network:fd231b29-f946-41ec-b362-17f6b682f7ee",
-      "name": "Healthcare in FY28 Budget",
-      "date": "2026-12-19T14:00:00Z",
-      "date_formatted": "2:00 PM, Saturday December 19, 2026",
-      "month_year": "2026-12",
-      "month_label": "December 2026",
-      "status": "confirmed",
-      "description": "<p>Join us for a political education event focused on Healthcare in the 2028 New York State budget! We'll discuss the Trump cuts in the Big Beautiful Bill and how we can expect the state to respond.</p>",
-      "browser_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
-      "signup_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
-      "location": "1191 Bedford Ave",
-      "borough": "Brooklyn"
-    },
-    {
       "id": "action_network:a8ee7875-c307-4585-be31-561c67f2a52d",
       "name": "NYHA Labor Power Mapping with Senator Gustavo Rivera!",
       "date": "2026-12-20T13:00:00Z",
@@ -204,37 +176,8 @@
           {
             "day": 19,
             "in_month": true,
-            "events": [
-              {
-                "id": "action_network:6f64545e-5a09-48d7-b831-a8d068b603c0",
-                "name": "Phone Zap for Power Mapping with Gustavo Rivera",
-                "date": "2026-12-19T09:00:00Z",
-                "date_formatted": "9:00 AM, Saturday December 19, 2026",
-                "month_year": "2026-12",
-                "month_label": "December 2026",
-                "status": "confirmed",
-                "description": "<p>Spend 5 min of your day reminding members about the Power Mapping with Gustavo Rivera!</p><div><strong>Link</strong>: https://party-phone-bank-dec20.vercel.app</div><div><br></div><div><strong>Volunteer access code</strong>: 122026</div><div><br></div><div><strong>Instructions</strong>: Open the link, enter the volunteer code, and follow the on-screen instructions.</div>",
-                "browser_url": "https://actionnetwork.org/events/phone-zap-for-power-mapping-with-gustavo-rivera",
-                "signup_url": "https://actionnetwork.org/events/phone-zap-for-power-mapping-with-gustavo-rivera",
-                "location": "Virtual Event",
-                "borough": ""
-              },
-              {
-                "id": "action_network:fd231b29-f946-41ec-b362-17f6b682f7ee",
-                "name": "Healthcare in FY28 Budget",
-                "date": "2026-12-19T14:00:00Z",
-                "date_formatted": "2:00 PM, Saturday December 19, 2026",
-                "month_year": "2026-12",
-                "month_label": "December 2026",
-                "status": "confirmed",
-                "description": "<p>Join us for a political education event focused on Healthcare in the 2028 New York State budget! We'll discuss the Trump cuts in the Big Beautiful Bill and how we can expect the state to respond.</p>",
-                "browser_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
-                "signup_url": "https://actionnetwork.org/events/healthcare-in-fy27-budget",
-                "location": "1191 Bedford Ave",
-                "borough": "Brooklyn"
-              }
-            ],
-            "is_today": true
+            "events": [],
+            "is_today": false
           }
         ],
         [
@@ -257,7 +200,7 @@
                 "borough": "New York "
               }
             ],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 21,
