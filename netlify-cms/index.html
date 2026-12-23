@@ -6,6 +6,10 @@
   <title>Beyond Diagnosis — Content Manager</title>
 </head>
 <body>
-  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <!-- Pinned with SRI. To upgrade, change the version and recompute the hash:
+       curl -sL https://unpkg.com/decap-cms@X.Y.Z/dist/decap-cms.js | openssl dgst -sha384 -binary | openssl base64 -A -->
+  <script src="https://unpkg.com/decap-cms@3.18.0/dist/decap-cms.js"
+          integrity="sha384-Vu0vdYOBhK+2KywHCtNZ9sCqpzkwx358AT6pCSg8om/clLoDzpWYF41jrtEk/WMM"
+          crossorigin="anonymous"></script>
 </body>
 </html>
