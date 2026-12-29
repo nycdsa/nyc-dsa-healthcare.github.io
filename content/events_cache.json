@@ -27,6 +27,20 @@
       "signup_url": "https://actionnetwork.org/events/hcwg-trba-new-years-eve-social",
       "location": "66 Rivington St",
       "borough": "New York"
+    },
+    {
+      "id": "action_network:00ee1ede-d2ab-4219-a705-344ec95bf3f0",
+      "name": "Welcome back New York Health Act...first day of session",
+      "date": "2027-01-06T11:00:00Z",
+      "date_formatted": "11:00 AM, Wednesday January 6, 2027",
+      "month_year": "2027-01",
+      "month_label": "January 2027",
+      "status": "confirmed",
+      "description": "<p>We'll be greeting legislators on their walk to the capitol for their first day back, and demand that they pass the New York Health Act this year.</p><p>After they have gone past, this usually takes an hour and a half or so, we will fan out to distribute flyers in the legislative office building. Then it's a wrap!</p>",
+      "browser_url": "https://actionnetwork.org/events/welcome-back-new-york-health-actfirst-day-of-session",
+      "signup_url": "https://actionnetwork.org/events/welcome-back-new-york-health-actfirst-day-of-session",
+      "location": " State St. ",
+      "borough": "Albany"
     }
   ],
   "calendar": [
@@ -356,7 +370,22 @@
           {
             "day": 6,
             "in_month": true,
-            "events": [],
+            "events": [
+              {
+                "id": "action_network:00ee1ede-d2ab-4219-a705-344ec95bf3f0",
+                "name": "Welcome back New York Health Act...first day of session",
+                "date": "2027-01-06T11:00:00Z",
+                "date_formatted": "11:00 AM, Wednesday January 6, 2027",
+                "month_year": "2027-01",
+                "month_label": "January 2027",
+                "status": "confirmed",
+                "description": "<p>We'll be greeting legislators on their walk to the capitol for their first day back, and demand that they pass the New York Health Act this year.</p><p>After they have gone past, this usually takes an hour and a half or so, we will fan out to distribute flyers in the legislative office building. Then it's a wrap!</p>",
+                "browser_url": "https://actionnetwork.org/events/welcome-back-new-york-health-actfirst-day-of-session",
+                "signup_url": "https://actionnetwork.org/events/welcome-back-new-york-health-actfirst-day-of-session",
+                "location": " State St. ",
+                "borough": "Albany"
+              }
+            ],
             "is_today": false
           },
           {
