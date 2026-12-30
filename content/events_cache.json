@@ -41,6 +41,20 @@
       "signup_url": "https://actionnetwork.org/events/welcome-back-new-york-health-actfirst-day-of-session",
       "location": " State St. ",
       "borough": "Albany"
+    },
+    {
+      "id": "action_network:c0639c16-7a2d-44ae-8720-7f72bd6f8e19",
+      "name": "Healthcare Working Group Organizing Committee candidate forum ",
+      "date": "2027-01-17T16:00:00Z",
+      "date_formatted": "4:00 PM, Sunday January 17, 2027",
+      "month_year": "2027-01",
+      "month_label": "January 2027",
+      "status": "confirmed",
+      "description": "<p>This will be a hybrid event allowing as many people as possible to hear from candidates and ask questions of them as they seek positions on the organizing committee of the NYC DSA  healthcare working group. We only have room for 30 in the conference room of the office, which we were able to book. In person access will be on a first come first serve basis. Figure to to get there early so you can be seated and we can get started right at 4. Thanks for understanding.</p>",
+      "browser_url": "https://actionnetwork.org/events/healthcare-working-group-organizing-committee-candidate-forum-2",
+      "signup_url": "https://actionnetwork.org/events/healthcare-working-group-organizing-committee-candidate-forum-2",
+      "location": "315 W. 35th Street",
+      "borough": "New York"
     }
   ],
   "calendar": [
@@ -241,7 +255,7 @@
             "day": 29,
             "in_month": true,
             "events": [],
-            "is_today": true
+            "is_today": false
           },
           {
             "day": 30,
@@ -262,7 +276,7 @@
                 "borough": "New York"
               }
             ],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 31,
@@ -455,7 +469,22 @@
           {
             "day": 17,
             "in_month": true,
-            "events": [],
+            "events": [
+              {
+                "id": "action_network:c0639c16-7a2d-44ae-8720-7f72bd6f8e19",
+                "name": "Healthcare Working Group Organizing Committee candidate forum ",
+                "date": "2027-01-17T16:00:00Z",
+                "date_formatted": "4:00 PM, Sunday January 17, 2027",
+                "month_year": "2027-01",
+                "month_label": "January 2027",
+                "status": "confirmed",
+                "description": "<p>This will be a hybrid event allowing as many people as possible to hear from candidates and ask questions of them as they seek positions on the organizing committee of the NYC DSA  healthcare working group. We only have room for 30 in the conference room of the office, which we were able to book. In person access will be on a first come first serve basis. Figure to to get there early so you can be seated and we can get started right at 4. Thanks for understanding.</p>",
+                "browser_url": "https://actionnetwork.org/events/healthcare-working-group-organizing-committee-candidate-forum-2",
+                "signup_url": "https://actionnetwork.org/events/healthcare-working-group-organizing-committee-candidate-forum-2",
+                "location": "315 W. 35th Street",
+                "borough": "New York"
+              }
+            ],
             "is_today": false
           },
           {
