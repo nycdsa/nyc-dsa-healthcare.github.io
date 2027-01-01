@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "id": "action_network:665b026d-2490-452c-9742-b47215e09046",
-      "name": "HCWG / TRBA New Year's Eve Social",
-      "date": "2026-12-31T20:00:00Z",
-      "date_formatted": "8:00 PM, Thursday December 31, 2026",
-      "month_year": "2026-12",
-      "month_label": "December 2026",
-      "status": "confirmed",
-      "description": "<p>Join the Healthcare Working Group and Trans Rights & Bodily Autonomy Working Group for a New Year's Eve social!</p>",
-      "browser_url": "https://actionnetwork.org/events/hcwg-trba-new-years-eve-social",
-      "signup_url": "https://actionnetwork.org/events/hcwg-trba-new-years-eve-social",
-      "location": "66 Rivington St",
-      "borough": "New York"
-    },
-    {
       "id": "action_network:00ee1ede-d2ab-4219-a705-344ec95bf3f0",
       "name": "Welcome back New York Health Act...first day of session",
       "date": "2027-01-06T11:00:00Z",
@@ -45,247 +31,6 @@
   ],
   "calendar": [
     {
-      "month_label": "December 2026",
-      "month_year": "2026-12",
-      "weeks": [
-        [
-          {
-            "day": 0,
-            "in_month": false,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 0,
-            "in_month": false,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 1,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 2,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 3,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 4,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 5,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          }
-        ],
-        [
-          {
-            "day": 6,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 7,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 8,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 9,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 10,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 11,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 12,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          }
-        ],
-        [
-          {
-            "day": 13,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 14,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 15,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 16,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 17,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 18,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 19,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          }
-        ],
-        [
-          {
-            "day": 20,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 21,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 22,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 23,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 24,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 25,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 26,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          }
-        ],
-        [
-          {
-            "day": 27,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 28,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 29,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 30,
-            "in_month": true,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 31,
-            "in_month": true,
-            "events": [
-              {
-                "id": "action_network:665b026d-2490-452c-9742-b47215e09046",
-                "name": "HCWG / TRBA New Year's Eve Social",
-                "date": "2026-12-31T20:00:00Z",
-                "date_formatted": "8:00 PM, Thursday December 31, 2026",
-                "month_year": "2026-12",
-                "month_label": "December 2026",
-                "status": "confirmed",
-                "description": "<p>Join the Healthcare Working Group and Trans Rights & Bodily Autonomy Working Group for a New Year's Eve social!</p>",
-                "browser_url": "https://actionnetwork.org/events/hcwg-trba-new-years-eve-social",
-                "signup_url": "https://actionnetwork.org/events/hcwg-trba-new-years-eve-social",
-                "location": "66 Rivington St",
-                "borough": "New York"
-              }
-            ],
-            "is_today": true
-          },
-          {
-            "day": 0,
-            "in_month": false,
-            "events": [],
-            "is_today": false
-          },
-          {
-            "day": 0,
-            "in_month": false,
-            "events": [],
-            "is_today": false
-          }
-        ]
-      ]
-    },
-    {
       "month_label": "January 2027",
       "month_year": "2027-01",
       "weeks": [
@@ -324,7 +69,7 @@
             "day": 1,
             "in_month": true,
             "events": [],
-            "is_today": false
+            "is_today": true
           },
           {
             "day": 2,
@@ -1251,6 +996,276 @@
           {
             "day": 30,
             "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          }
+        ]
+      ]
+    },
+    {
+      "month_label": "May 2027",
+      "month_year": "2027-05",
+      "weeks": [
+        [
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 1,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          }
+        ],
+        [
+          {
+            "day": 2,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 3,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 4,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 5,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 6,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 7,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 8,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          }
+        ],
+        [
+          {
+            "day": 9,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 10,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 11,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 12,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 13,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 14,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 15,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          }
+        ],
+        [
+          {
+            "day": 16,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 17,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 18,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 19,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 20,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 21,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 22,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          }
+        ],
+        [
+          {
+            "day": 23,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 24,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 25,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 26,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 27,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 28,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 29,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          }
+        ],
+        [
+          {
+            "day": 30,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 31,
+            "in_month": true,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
+            "events": [],
+            "is_today": false
+          },
+          {
+            "day": 0,
+            "in_month": false,
             "events": [],
             "is_today": false
           },
